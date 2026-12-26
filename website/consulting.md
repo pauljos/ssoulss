@@ -2,10 +2,12 @@
 layout: page-modern
 title: Consulting
 permalink: /consulting/
+description: "Data strategy, analytics, AI, machine learning and cloud engineering consulting, from discovery to production."
 ---
 
 <!-- Page Hero -->
 <section class="page-hero">
+  <div class="rosette" data-rosette></div>
   <div class="page-hero-content">
     <h1>Data, AI & Cloud Engineering Consulting</h1>
     <p>We help organisations turn data into measurable outcomes. Our consulting covers data strategy, analytics, AI/ML, and cloud data engineering — supporting discovery, pilots and production rollouts.</p>
@@ -74,18 +76,18 @@ permalink: /consulting/
   <div class="content-section">
     <h2 class="section-title">Our Expertise</h2>
     <div class="grid-3">
-      <div class="card-modern" style="text-align: center;">
-        <div style="font-size: 48px; font-weight: 900; color: #2563eb; margin-bottom: 12px;">20+</div>
+      <div class="card-modern">
+        <div class="stat">20+</div>
         <h3>Years Experience</h3>
         <p>Combined industry experience across healthcare, logistics, finance and enterprise platforms.</p>
       </div>
-      <div class="card-modern" style="text-align: center;">
-        <div style="font-size: 48px; font-weight: 900; color: #2563eb; margin-bottom: 12px;">50+</div>
+      <div class="card-modern">
+        <div class="stat">50+</div>
         <h3>Projects Delivered</h3>
         <p>Successful projects from MVP to enterprise scale across multiple industries and geographies.</p>
       </div>
-      <div class="card-modern" style="text-align: center;">
-        <div style="font-size: 48px; font-weight: 900; color: #2563eb; margin-bottom: 12px;">99.9%</div>
+      <div class="card-modern">
+        <div class="stat">99.9%</div>
         <h3>Uptime SLA</h3>
         <p>Enterprise-grade reliability with 24/7 monitoring and support for production systems.</p>
       </div>
@@ -103,7 +105,7 @@ permalink: /consulting/
           </svg>
         </span>
         <h3>Healthcare</h3>
-        <p>HIPAA-compliant solutions for clinics, hospitals, and health tech platforms.</p>
+        <p>Privacy-focused solutions for clinics, hospitals, and health tech platforms.</p>
       </div>
       <div class="card-modern">
         <span class="card-icon">
@@ -202,14 +204,16 @@ permalink: /consulting/
       </div>
     </div>
   </div>
+</div>
 
-  <!-- CTA Section -->
-  <div class="content-section" style="text-align: center; padding: 64px 0;">
-    <h2 class="section-title">Ready to get started?</h2>
-    <p style="font-size: 18px; color: #64748b; margin-bottom: 32px;">Let's discuss how we can help transform your data and AI initiatives.</p>
-    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <a href="/contact/" class="btn-modern btn-primary-modern" style="padding: 14px 32px; font-size: 16px;">Contact Us</a>
-      <a href="/request-demo/" class="btn-modern btn-secondary-modern" style="padding: 14px 32px; font-size: 16px;">Request Demo</a>
+<section class="cta-section">
+  <div class="rosette" data-rosette></div>
+  <div class="cta-container">
+    <h2>Ready to get started?</h2>
+    <p>Let's discuss how we can help transform your data and AI initiatives.</p>
+    <div class="hero-buttons">
+      <a href="/contact/" class="btn-hero btn-hero-white">Contact Us</a>
+      <a href="/request-demo/" class="btn-hero btn-hero-outline">Request Demo</a>
     </div>
   </div>
-</div>
+</section>

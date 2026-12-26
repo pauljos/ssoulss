@@ -1,7 +1,7 @@
 ---
 layout: product-page
 title: About
-permalink: /about/
+published: false  # older draft of the live page, kept for reference
 ---
 
 <!-- Hero Section -->

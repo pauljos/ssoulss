@@ -1,59 +1,61 @@
 ---
-layout: page-modern
-title: Terms of Use
+layout: policy
+title: Terms of service
 permalink: /policies/terms/
+redirect_from: [/terms/, /terms.html]
+description: "The terms for using the SSoulSS website and products."
+intro: "The terms for using this website and our products. Please read them carefully."
+updated: "26 December 2026"
 ---
 
+## Accepting these terms
 
-<!-- Page Hero -->
-<section class="page-hero">
-	<div class="page-hero-content">
-		<h1>Terms of Service</h1>
-		<p>These terms govern your use of SSoulSS products and services. Please read them carefully.</p>
-		<p style="font-size: 15px; color: #64748b; margin-top: 12px;">Last updated: 3 January 2026</p>
-	</div>
-</section>
+These terms apply to this website and to our products: DocAround (formerly Souldoc), Bookly, Texa, SoulModel, SoulVault and SoulsHS. By using them you agree to these terms and to our [privacy policy](/policies/privacy/).
 
-<div class="page-content">
+If you have a signed agreement with us, or a product shows its own terms, those come first wherever they differ from this page.
 
-<div class="content-section">
-<h2 class="section-title">Acceptance of Terms</h2>
-<p>By accessing or using our website, products, or services, you agree to these Terms of Service and our Privacy Policy.</p>
-</div>
+## Using our services
 
-<div class="content-section">
-<h2 class="section-title">Use of Services</h2>
-<ul>
-	<li>You must comply with all applicable laws and regulations.</li>
-	<li>You may not misuse our services or attempt to access them using a method other than the interface and instructions we provide.</li>
-</ul>
-</div>
+- Follow the laws that apply to you.
+- Give accurate information, and keep your sign-in details private.
+- Use our services only through the interfaces and instructions we provide.
+- Do not try to disrupt them, bypass their security or access other people's data.
+- Do not upload content you have no right to share.
 
-<div class="content-section">
-<h2 class="section-title">Intellectual Property</h2>
-<ul>
-	<li>All content, trademarks, and data on this site are the property of SSoulSS or its licensors.</li>
-</ul>
-</div>
+We may suspend access that puts our services or other people at risk.
 
-<div class="content-section">
-<h2 class="section-title">Disclaimers & Limitation of Liability</h2>
-<ul>
-	<li>Our services are provided "as is" without warranties of any kind.</li>
-	<li>We are not liable for any damages or losses resulting from your use of our services.</li>
-</ul>
-</div>
+## Your content
 
-<div class="content-section">
-<h2 class="section-title">Changes</h2>
-<ul>
-	<li>We may update these terms from time to time. Material changes will be posted on this page.</li>
-</ul>
-</div>
+You keep ownership of the data and documents you put into our products. You allow us to process them only to provide and support the service.
 
-<div class="content-section">
-<h2 class="section-title">Contact</h2>
-<p>For questions about these terms, please <a href="/contact/">contact us</a>.</p>
-</div>
+If you enter other people's personal data, you are responsible for having the right to do so.
 
-</div>
+## Health information
+
+DocAround helps patients and providers arrange appointments and manage records. It does not give medical advice and is not for emergencies. In an emergency, call your local emergency number.
+
+## AI features
+
+AI-generated suggestions can be wrong. Check them before you rely on them.
+
+## Our content
+
+The text, design, software and trademarks on this site and in our products belong to SSoulSS or its licensors.
+
+## Other services
+
+Our products and website may link to or work with services run by others. Their own terms apply to those.
+
+## Our responsibility to you
+
+We work to keep our services available and accurate, but unless we have agreed otherwise in writing they are provided "as is", without a promise that they will be uninterrupted or error-free.
+
+As far as the law allows, we are not liable for indirect or consequential losses that result from using our services. Nothing in these terms limits liability, or removes consumer rights, that by law cannot be limited or removed.
+
+## Changes
+
+We may update these terms from time to time. We will post changes here and update the date at the top.
+
+## Contact
+
+If you have a question about these terms, please [contact us](/contact/).

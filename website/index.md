@@ -1,10 +1,8 @@
 ---
 layout: home-modern
-title: Home
+title: "Enterprise software and AI consulting"
 permalink: /
-excerpt: "Enterprise software products and data consulting. Healthcare, apparel ERP, HSE, scheduling — built with AI."
-hero_title: "Build products users love with AI-driven engineering"
-hero_subtitle: "Enterprise-ready solutions that respect privacy. Transform your ideas into scalable, intelligent applications with expert engineering and cutting-edge AI."
+description: "SSoulSS builds AI-powered products for healthcare, apparel, safety, scheduling and data, with engineering and consulting teams in Kochi and London."
 ---
 
 

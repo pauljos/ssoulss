@@ -2,12 +2,12 @@
 layout: page
 title: Policies
 permalink: /policies/
+description: "Privacy, terms and cookie policies for SSoulSS and all of its products."
+intro: "How we handle your data, and the terms that apply to this website and all of our products."
 ---
 
-This section contains our legal pages and policies.
-
-- [Privacy Policy](/policies/privacy/)
-- [Terms of Use](/policies/terms/)
-- [Cookie Policy](/policies/cookies/)
-
-If you need a consolidated PDF or have questions about our policies, please use the <a href="/delete-request/">Privacy & Data Requests</a> form and choose "Access" or "Other" as appropriate.
+- [Privacy policy](/policies/privacy/): what we collect, why, and your rights
+- [Terms of service](/policies/terms/): the rules for using our website and products
+- [Cookie policy](/policies/cookies/): what is stored on your device
+- [DocAround app privacy](/privacy.html): the policy for the DocAround app
+- [Your data requests](/delete-request/): ask us to delete, correct or export your data

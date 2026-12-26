@@ -8,6 +8,7 @@ theme: "minimal-mistakes-jekyll"
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-redirect-from
 
 # Ensure policies and legal pages are always included
 include:
@@ -24,6 +25,21 @@ highlighter: rouge
 defaults:
   - scope:
       path: ""
+    values:
+      image: /assets/images/og.png
+  - scope:
+      path: ""
       type: "posts"
     values:
-      layout: "single"
+      layout: "post"
+
+# Not part of the website
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - _headers
+  - assets/images/README.md
+  # stock clips no page uses
+  - assets/images/*.mp4

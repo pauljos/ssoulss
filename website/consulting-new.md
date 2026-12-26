@@ -1,7 +1,7 @@
 ---
 layout: product-page
 title: Consulting
-permalink: /consulting/
+published: false  # older draft of the live page, kept for reference
 ---
 
 <!-- Hero Section -->

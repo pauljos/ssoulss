@@ -1,20 +1,17 @@
-ssoulss website (Jekyll + Minimal Mistakes)
+# ssoulss.com
 
-This folder contains a small Jekyll site scaffold that uses the Minimal Mistakes remote theme. The site source lives under `website/` and is built by the GitHub Actions workflow `/.github/workflows/deploy-pages.yml`.
+A Jekyll site, built and published to GitHub Pages by `.github/workflows/gh-pages.yml` on every push to `main`.
 
-Quick notes
+- **Themes:** `_data/themes.yml` holds every season, festival, country, colour and headline. Moving festivals (Onam, Diwali, Holi, Easter, Lunar New Year) have dates up to 2030; add later years there.
+- **Preview a theme:** `/?country=IN&date=2027-09-12` or `/?theme=diwali`
+- **Look and feel:** `assets/css/site.css`, with one shared layout in `_layouts/default.html`.
+- **Menu:** `_data/navigation.yml`
+- **Policies:** `policies/`, plus `docaround-privacy.md` for the app.
 
-- The site uses the `mmistakes/minimal-mistakes` remote theme.
-- The `CNAME` file is set to `ssoulss.com`. Make sure DNS points to GitHub Pages.
-- To build locally:
+To run it locally:
 
 ```bash
-# from repo root
 cd website
-# install bundler if needed
-gem install bundler
 bundle install
 bundle exec jekyll serve
 ```
-
-If you'd like a different canonical URL or more pages, tell me what content you want and I will add it.

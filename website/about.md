@@ -2,10 +2,12 @@
 layout: page-modern
 title: About
 permalink: /about/
+description: "SSoulSS designs and ships practical AI products that respect people and privacy, from Kochi and London."
 ---
 
 <!-- Page Hero -->
 <section class="page-hero">
+  <div class="rosette" data-rosette></div>
   <div class="page-hero-content">
     <h1>About SSoulSS</h1>
     <p>We design and ship practical AI products that respect people and privacy. Our work focuses on measurable operational improvements delivered with empathy and strong engineering practices.</p>
@@ -78,7 +80,7 @@ permalink: /about/
             <path d="M22 12h-4l-3 9L9 3l-3 9H2" fill="#FBCFE8" stroke="#EC4899"/>
           </svg>
         </span>
-        <h3>Souldoc</h3>
+        <h3>DocAround</h3>
         <p>Secure appointment & clinic workflow platform with compliance-first UX for modern healthcare practices.</p>
       </div>
       <div class="card-modern">
@@ -146,36 +148,26 @@ permalink: /about/
   <div class="content-section">
     <h2 class="section-title">Where We Work</h2>
     <div class="grid-2">
-      <div class="card-modern" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
-        <span class="card-icon">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="2">
-            <circle cx="12" cy="10" r="3" fill="#FFF" stroke="#FFF"/>
-            <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z" fill="rgba(255,255,255,0.3)" stroke="#FFF"/>
-          </svg>
-        </span>
-        <h3 style="color: white;">India</h3>
-        <p style="color: rgba(255, 255, 255, 0.9);">Engineering hub in Kochi with local delivery capabilities and deep expertise in healthcare and fintech domains.</p>
+      <div class="card-modern">
+        <h3>India</h3>
+        <p>Engineering hub in Kochi with local delivery capabilities and deep expertise in healthcare and fintech domains.</p>
       </div>
-      <div class="card-modern" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white;">
-        <span class="card-icon">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="2">
-            <circle cx="12" cy="10" r="3" fill="#FFF" stroke="#FFF"/>
-            <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z" fill="rgba(255,255,255,0.3)" stroke="#FFF"/>
-          </svg>
-        </span>
-        <h3 style="color: white;">United Kingdom</h3>
-        <p style="color: rgba(255, 255, 255, 0.9);">Client services and partnerships in London, supporting enterprise clients across Europe and North America.</p>
+      <div class="card-modern">
+        <h3>United Kingdom</h3>
+        <p>Client services and partnerships in London, supporting enterprise clients across Europe and North America.</p>
       </div>
-    </div>
-  </div>
-
-  <!-- CTA Section -->
-  <div class="content-section" style="text-align: center; padding: 64px 0;">
-    <h2 class="section-title">Ready to work together?</h2>
-    <p style="font-size: 18px; color: #64748b; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">Let's discuss how we can help transform your data and AI initiatives into measurable business outcomes.</p>
-    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <a href="/contact/" class="btn-modern btn-primary-modern" style="padding: 14px 32px; font-size: 16px;">Get in Touch</a>
-      <a href="/consulting/" class="btn-modern btn-secondary-modern" style="padding: 14px 32px; font-size: 16px;">Our Services</a>
     </div>
   </div>
 </div>
+
+<section class="cta-section">
+  <div class="rosette" data-rosette></div>
+  <div class="cta-container">
+    <h2>Ready to work together?</h2>
+    <p>Let's discuss how we can help transform your data and AI initiatives into measurable business outcomes.</p>
+    <div class="hero-buttons">
+      <a href="/contact/" class="btn-hero btn-hero-white">Get in Touch</a>
+      <a href="/consulting/" class="btn-hero btn-hero-outline">Our Services</a>
+    </div>
+  </div>
+</section>

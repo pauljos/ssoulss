@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="rosette" data-rosette></div>
+  <div class="page-hero-content">
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.intro }}</p>
+    <p class="updated">Last updated: {{ page.updated }}</p>
+  </div>
+</section>
+<div class="page-content policy">
+  <nav class="policy-nav" aria-label="Policies">
+    <a href="/policies/privacy/"{% if page.url == '/policies/privacy/' %} aria-current="page"{% endif %}>Privacy policy</a>
+    <a href="/policies/terms/"{% if page.url == '/policies/terms/' %} aria-current="page"{% endif %}>Terms of service</a>
+    <a href="/policies/cookies/"{% if page.url == '/policies/cookies/' %} aria-current="page"{% endif %}>Cookie policy</a>
+    <a href="/privacy.html"{% if page.url == '/privacy.html' %} aria-current="page"{% endif %}>DocAround app privacy</a>
+    <a href="/delete-request/">Your data requests</a>
+  </nav>
+  <div class="prose">
+{{ content }}
+  </div>
+</div>

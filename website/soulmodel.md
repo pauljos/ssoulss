@@ -2,42 +2,19 @@
 layout: product-page
 title: SoulModel
 permalink: /soulmodel/
+description: "SoulModel merges source systems into Data Vault or dimensional models with AI assistance, and exports DDL, reports and diagrams."
 ---
 
-<style>
-  .product-hero {
-    background: linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #6366f1 100%) !important;
-  }
-</style>
-
 <section class="product-hero">
+  <div class="rosette" data-rosette></div>
   <div class="hero-container">
     <div class="hero-content">
-      <div class="hero-badges">
-        <span class="hero-badge">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
-            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" fill="#6366f1" stroke="#4f46e5"/>
-          </svg>
-          AI-Powered
-        </span>
-        <span class="hero-badge">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
-            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" fill="#F97316" stroke="#EA580C"/>
-            <circle cx="12" cy="10" r="3" fill="#FFF" stroke="#EA580C"/>
-          </svg>
-          Enterprise Scale
-        </span>
-      </div>
+      <p class="product-name">SoulModel</p>
       <h1>Transform data into intelligence — <br>powered by AI</h1>
       <p>AI-powered platform that merges multiple source systems into unified Data Vault or Dimensional models. Enterprise-grade, lightning-fast, intelligent.</p>
       <div class="hero-buttons">
-        <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" class="btn-hero btn-hero-white">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 6px;">
-            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4m-5-4 5-5-5-5m5 5H3"/>
-          </svg>
-          Start Modelling →
-        </a>
-        <a href="https://soulmodel-frontend.onrender.com/dashboard" target="_blank" class="btn-hero btn-hero-outline">Dashboard</a>
+        <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Modelling</a>
+        <a href="https://soulmodel-frontend.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-outline">Dashboard</a>
       </div>
     </div>
     <div class="hero-image">
@@ -47,42 +24,42 @@ permalink: /soulmodel/
         <circle cx="40" cy="38" r="6" fill="#ef4444"/>
         <circle cx="56" cy="38" r="6" fill="#eab308"/>
         <circle cx="72" cy="38" r="6" fill="#22c55e"/>
-        <text x="100" y="43" fill="#64748b" font-size="11" font-weight="600" font-family="Inter">SoulModel · Data Modeler</text>
+        <text x="100" y="43" fill="#64748b" font-size="11" font-weight="600" font-family="Figtree, sans-serif">SoulModel · Data Modeler</text>
         <!-- Source box -->
         <rect x="20" y="70" width="160" height="44" rx="8" fill="#1e293b" stroke="#6366f1" stroke-width="1"/>
-        <text x="30" y="88" fill="#a5b4fc" font-size="10" font-weight="700" font-family="Inter">SOURCE SYSTEMS</text>
-        <text x="30" y="104" fill="#94a3b8" font-size="9" font-family="Inter">PostgreSQL · SAP · Salesforce</text>
+        <text x="30" y="88" fill="#a5b4fc" font-size="10" font-weight="700" font-family="Figtree, sans-serif">SOURCE SYSTEMS</text>
+        <text x="30" y="104" fill="#94a3b8" font-size="9" font-family="Figtree, sans-serif">PostgreSQL · SAP · Salesforce</text>
         <!-- Arrow -->
         <path d="M188 92h24" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 2"/>
         <polygon points="214,88 214,96 222,92" fill="#6366f1"/>
         <!-- AI box -->
         <rect x="220" y="70" width="160" height="44" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-width="1"/>
-        <text x="230" y="88" fill="#c4b5fd" font-size="10" font-weight="700" font-family="Inter">AI ENGINE</text>
-        <text x="230" y="104" fill="#94a3b8" font-size="9" font-family="Inter">GPT-4 · Claude · Custom</text>
+        <text x="230" y="88" fill="#c4b5fd" font-size="10" font-weight="700" font-family="Figtree, sans-serif">AI ENGINE</text>
+        <text x="230" y="104" fill="#94a3b8" font-size="9" font-family="Figtree, sans-serif">GPT-4 · Claude · Custom</text>
         <!-- Arrow 2 -->
         <path d="M188 148h24" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 2"/>
         <polygon points="214,144 214,152 222,148" fill="#6366f1"/>
         <!-- Output box -->
         <rect x="20" y="126" width="360" height="44" rx="8" fill="#1e293b" stroke="#22c55e" stroke-width="1"/>
-        <text x="30" y="144" fill="#6ee7b7" font-size="10" font-weight="700" font-family="Inter">GENERATED MODEL</text>
-        <text x="30" y="160" fill="#94a3b8" font-size="9" font-family="Inter">Data Vault · Dimensional · DDL · ERD</text>
+        <text x="30" y="144" fill="#6ee7b7" font-size="10" font-weight="700" font-family="Figtree, sans-serif">GENERATED MODEL</text>
+        <text x="30" y="160" fill="#94a3b8" font-size="9" font-family="Figtree, sans-serif">Data Vault · Dimensional · DDL · ERD</text>
         <!-- Model diagram -->
         <rect x="20" y="184" width="106" height="50" rx="6" fill="#312e81" opacity="0.6"/>
-        <text x="34" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Inter">Hub_Customer</text>
-        <text x="34" y="216" fill="#64748b" font-size="7" font-family="Inter">PK: customer_id</text>
+        <text x="34" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Figtree, sans-serif">Hub_Customer</text>
+        <text x="34" y="216" fill="#64748b" font-size="7" font-family="Figtree, sans-serif">PK: customer_id</text>
         <rect x="140" y="184" width="106" height="50" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.5"/>
-        <text x="154" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Inter">Sat_Customer</text>
-        <text x="154" y="216" fill="#64748b" font-size="7" font-family="Inter">FK: customer_id</text>
+        <text x="154" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Figtree, sans-serif">Sat_Customer</text>
+        <text x="154" y="216" fill="#64748b" font-size="7" font-family="Figtree, sans-serif">FK: customer_id</text>
         <rect x="260" y="184" width="120" height="50" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.5"/>
-        <text x="274" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Inter">Link_Order</text>
-        <text x="274" y="216" fill="#64748b" font-size="7" font-family="Inter">FK: customer_id</text>
+        <text x="274" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Figtree, sans-serif">Link_Order</text>
+        <text x="274" y="216" fill="#64748b" font-size="7" font-family="Figtree, sans-serif">FK: customer_id</text>
         <!-- Lines between boxes -->
         <line x1="126" y1="209" x2="140" y2="209" stroke="#6366f1" stroke-width="0.5"/>
         <line x1="246" y1="209" x2="260" y2="209" stroke="#6366f1" stroke-width="0.5"/>
         <!-- Status bar -->
         <rect x="20" y="248" width="360" height="30" rx="8" fill="#1e293b"/>
         <rect x="22" y="250" width="120" height="26" rx="6" fill="#22c55e" opacity="0.15"/>
-        <text x="32" y="267" fill="#22c55e" font-size="9" font-weight="600" font-family="Inter">● Model ready</text>
+        <text x="32" y="267" fill="#22c55e" font-size="9" font-weight="600" font-family="Figtree, sans-serif">● Model ready</text>
       </svg>
     </div>
   </div>
@@ -152,7 +129,7 @@ permalink: /soulmodel/
         <p>Download DDL scripts, Excel reports, JSON schemas, or ERD diagrams. Integrate seamlessly with your existing data pipeline.</p>
       </div>
       <div class="feature-box">
-        <div class="feature-icon">📊</div>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
         <h3>Multi-Database Support</h3>
         <p>Generate models for PostgreSQL, MySQL, Snowflake, and more. One platform, unlimited database targets.</p>
       </div>
@@ -161,12 +138,13 @@ permalink: /soulmodel/
 </section>
 
 <section class="cta-section">
-  <div class="section-container" style="text-align:center;">
-    <h2 class="section-title" style="color:#fff;">Ready to transform your data?</h2>
-    <p class="section-subtitle" style="color:rgba(255,255,255,0.8);margin-bottom:32px;">Join enterprises using SoulModel to build next-generation data warehouses.</p>
-    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" class="btn-hero btn-hero-white" style="background:#ffffff;color:#4338ca;text-decoration:none;padding:14px 32px;border-radius:10px;font-weight:700;">Start Modelling →</a>
-      <a href="/request-demo/" class="btn-hero btn-hero-outline" style="color:#fff;border-color:rgba(255,255,255,0.3);text-decoration:none;padding:14px 32px;border-radius:10px;font-weight:600;">Request Demo</a>
+  <div class="rosette" data-rosette></div>
+  <div class="cta-container">
+    <h2>Ready to transform your data?</h2>
+    <p>Join enterprises using SoulModel to build next-generation data warehouses.</p>
+    <div class="hero-buttons">
+      <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Modelling</a>
+      <a href="/request-demo/" class="btn-hero btn-hero-outline">Request Demo</a>
     </div>
   </div>
 </section>

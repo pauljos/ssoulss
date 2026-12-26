@@ -1,22 +1,11 @@
 main:
-  - title: Home
-    url: /
-  - title: Souldoc
-    url: /souldoc/
-  - title: Texa
-    url: /texa/
-  - title: Bookly
-    url: /bookly/
-  - title: About
-    url: /about/
+  - title: Products
+    url: /product-stack/
   - title: Consulting
     url: /consulting/
+  - title: About
+    url: /about/
   - title: Locations
     url: /locations/
   - title: Contact
     url: /contact/
-
-  - title: Privacy Policy
-    url: /policies/privacy/
-  - title: Terms of Service
-    url: /policies/terms/

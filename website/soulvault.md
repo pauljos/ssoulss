@@ -2,43 +2,19 @@
 layout: product-page
 title: SoulVault
 permalink: /soulvault/
+description: "SoulVault is a secure document exchange platform with delivery tracking, access control and AI-powered insights."
 ---
 
-<style>
-  .product-hero {
-    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0ea5e9 100%) !important;
-  }
-</style>
-
 <section class="product-hero">
+  <div class="rosette" data-rosette></div>
   <div class="hero-container">
     <div class="hero-content">
-      <div class="hero-badges">
-        <span class="hero-badge">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
-            <rect x="3" y="11" width="18" height="11" rx="2" fill="#38BDF8" stroke="#0284C7"/>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="#0284C7"/>
-          </svg>
-          Enterprise Security
-        </span>
-        <span class="hero-badge">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
-            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" fill="#F97316" stroke="#EA580C"/>
-            <circle cx="12" cy="10" r="3" fill="#FFF" stroke="#EA580C"/>
-          </svg>
-          99.9% Uptime
-        </span>
-      </div>
+      <p class="product-name">SoulVault</p>
       <h1>Build data exchange <br>users trust</h1>
       <p>Secure document exchange platform with AI-powered insights, real-time delivery tracking, and enterprise-grade security — all in one powerful solution.</p>
       <div class="hero-buttons">
-        <a href="https://soulvault-u246.onrender.com/" target="_blank" class="btn-hero btn-hero-white">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 6px;">
-            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4m-5-4 5-5-5-5m5 5H3"/>
-          </svg>
-          Explore Platform →
-        </a>
-        <a href="https://soulvault-u246.onrender.com/admin-dashboard.html" target="_blank" class="btn-hero btn-hero-outline">Admin Dashboard</a>
+        <a href="https://soulvault-u246.onrender.com/" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Explore Platform</a>
+        <a href="https://soulvault-u246.onrender.com/admin-dashboard.html" target="_blank" rel="noopener" class="btn-hero btn-hero-outline">Admin Dashboard</a>
       </div>
     </div>
     <div class="hero-image">
@@ -46,40 +22,40 @@ permalink: /soulvault/
         <rect width="400" height="300" rx="16" fill="#0f172a"/>
         <rect x="20" y="20" width="360" height="36" rx="8" fill="#1e293b"/>
         <circle cx="40" cy="38" r="6" fill="#ef4444"/><circle cx="56" cy="38" r="6" fill="#eab308"/><circle cx="72" cy="38" r="6" fill="#22c55e"/>
-        <text x="100" y="43" fill="#64748b" font-size="11" font-weight="600" font-family="Inter">SoulVault · Secure Exchange</text>
+        <text x="100" y="43" fill="#64748b" font-size="11" font-weight="600" font-family="Figtree, sans-serif">SoulVault · Secure Exchange</text>
         <!-- Vault icon -->
         <rect x="30" y="70" width="340" height="50" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
         <rect x="50" y="80" width="80" height="30" rx="6" fill="#0ea5e9" opacity="0.2"/>
-        <text x="56" y="100" fill="#7dd3fc" font-size="10" font-weight="700" font-family="Inter">🔐 256-bit</text>
+        <text x="56" y="100" fill="#7dd3fc" font-size="10" font-weight="700" font-family="Figtree, sans-serif">🔐 256-bit</text>
         <line x1="140" y1="95" x2="170" y2="95" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 2"/>
         <polygon points="172,91 172,99 178,95" fill="#38bdf8"/>
         <rect x="180" y="80" width="80" height="30" rx="6" fill="#38bdf8" opacity="0.15"/>
-        <text x="186" y="100" fill="#7dd3fc" font-size="10" font-weight="700" font-family="Inter">📄 Docs</text>
+        <text x="186" y="100" fill="#7dd3fc" font-size="10" font-weight="700" font-family="Figtree, sans-serif">📄 Docs</text>
         <line x1="270" y1="95" x2="300" y2="95" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 2"/>
         <polygon points="302,91 302,99 308,95" fill="#38bdf8"/>
         <rect x="310" y="80" width="50" height="30" rx="6" fill="#22c55e" opacity="0.15"/>
-        <text x="316" y="100" fill="#4ade80" font-size="10" font-weight="700" font-family="Inter">✓</text>
+        <text x="316" y="100" fill="#4ade80" font-size="10" font-weight="700" font-family="Figtree, sans-serif">✓</text>
         <!-- Industry badges -->
         <rect x="30" y="136" width="100" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="0.5"/>
-        <text x="40" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Inter">🏦 Banking</text>
+        <text x="40" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">🏦 Banking</text>
         <rect x="140" y="136" width="110" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="0.5"/>
-        <text x="150" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Inter">🏥 Healthcare</text>
+        <text x="150" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">🏥 Healthcare</text>
         <rect x="260" y="136" width="110" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="0.5"/>
-        <text x="270" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Inter">🏛️ Government</text>
+        <text x="270" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">🏛️ Government</text>
         <!-- Stats row -->
         <rect x="30" y="180" width="105" height="55" rx="8" fill="#1e293b"/>
-        <text x="42" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Inter">ACTIVE USERS</text>
-        <text x="42" y="222" fill="#38bdf8" font-size="20" font-weight="900" font-family="Inter">10K+</text>
+        <text x="42" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Figtree, sans-serif">ACTIVE USERS</text>
+        <text x="42" y="222" fill="#38bdf8" font-size="20" font-weight="900" font-family="Figtree, sans-serif">10K+</text>
         <rect x="148" y="180" width="105" height="55" rx="8" fill="#1e293b"/>
-        <text x="160" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Inter">UPTIME</text>
-        <text x="160" y="222" fill="#22c55e" font-size="20" font-weight="900" font-family="Inter">99.9%</text>
+        <text x="160" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Figtree, sans-serif">UPTIME</text>
+        <text x="160" y="222" fill="#22c55e" font-size="20" font-weight="900" font-family="Figtree, sans-serif">99.9%</text>
         <rect x="266" y="180" width="105" height="55" rx="8" fill="#1e293b"/>
-        <text x="278" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Inter">COMPLIANCE</text>
-        <text x="278" y="222" fill="#fbbf24" font-size="20" font-weight="900" font-family="Inter">GDPR ✓</text>
+        <text x="278" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Figtree, sans-serif">COMPLIANCE</text>
+        <text x="278" y="222" fill="#fbbf24" font-size="20" font-weight="900" font-family="Figtree, sans-serif">GDPR ✓</text>
         <!-- Bottom bar -->
         <rect x="30" y="250" width="340" height="30" rx="6" fill="#1e293b"/>
         <rect x="32" y="252" width="120" height="26" rx="4" fill="#0ea5e9" opacity="0.12"/>
-        <text x="42" y="270" fill="#38bdf8" font-size="9" font-weight="600" font-family="Inter">● All systems secure</text>
+        <text x="42" y="270" fill="#38bdf8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">● All systems secure</text>
       </svg>
     </div>
   </div>
@@ -111,7 +87,7 @@ permalink: /soulvault/
         <p>Transform billions of data points into actionable insights. AI-powered analytics delivers real-time visibility so teams can track performance and deliver quality faster.</p>
       </div>
       <div class="feature-box">
-        <div class="feature-icon">📱</div>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <h3>Mobile Access</h3>
         <p>Access your vault from anywhere. Native mobile apps for iOS and Android ensure secure document access on thousands of devices, anytime, anywhere.</p>
       </div>
@@ -152,30 +128,31 @@ permalink: /soulvault/
 </section>
 
 <!-- Industry Section -->
-<section style="padding:80px 24px;background:#f8fafc;text-align:center;">
+<section class="home-section">
   <div class="section-container">
     <h2 class="section-title">Built for every industry</h2>
     <p class="section-subtitle">From banking to healthcare, retail to government — secure data exchange trusted by thousands of organizations worldwide.</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;max-width:800px;margin:40px auto 0;">
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">🏦</div><div style="font-weight:600;font-size:14px;">Banking</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">🏥</div><div style="font-weight:600;font-size:14px;">Healthcare</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">⚡</div><div style="font-weight:600;font-size:14px;">Utilities</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">🛒</div><div style="font-weight:600;font-size:14px;">Retail</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">🎓</div><div style="font-weight:600;font-size:14px;">Education</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">🏛️</div><div style="font-weight:600;font-size:14px;">Government</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">🛡️</div><div style="font-weight:600;font-size:14px;">Insurance</div></div>
-      <div style="background:#fff;padding:20px;border-radius:12px;border:1px solid #e2e8f0;"><div style="font-size:24px;margin-bottom:8px;">📡</div><div style="font-weight:600;font-size:14px;">Telecom</div></div>
+    <div class="tiles">
+      <div class="tile"><h3>Banking</h3></div>
+      <div class="tile"><h3>Healthcare</h3></div>
+      <div class="tile"><h3>Utilities</h3></div>
+      <div class="tile"><h3>Retail</h3></div>
+      <div class="tile"><h3>Education</h3></div>
+      <div class="tile"><h3>Government</h3></div>
+      <div class="tile"><h3>Insurance</h3></div>
+      <div class="tile"><h3>Telecom</h3></div>
     </div>
   </div>
 </section>
 
 <section class="cta-section">
-  <div class="section-container" style="text-align:center;">
-    <h2 class="section-title" style="color:#fff;">Ready to start securing data?</h2>
-    <p class="section-subtitle" style="color:rgba(255,255,255,0.8);margin-bottom:32px;">Set up in minutes and deliver your first document today.</p>
-    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="https://soulvault-u246.onrender.com/" target="_blank" class="btn-hero btn-hero-white" style="background:#ffffff;color:#0ea5e9;text-decoration:none;padding:14px 32px;border-radius:10px;font-weight:700;">Start Free Trial →</a>
-      <a href="/request-demo/" class="btn-hero btn-hero-outline" style="color:#fff;border-color:rgba(255,255,255,0.3);text-decoration:none;padding:14px 32px;border-radius:10px;font-weight:600;">Request Demo</a>
+  <div class="rosette" data-rosette></div>
+  <div class="cta-container">
+    <h2>Ready to start securing data?</h2>
+    <p>Set up in minutes and deliver your first document today.</p>
+    <div class="hero-buttons">
+      <a href="https://soulvault-u246.onrender.com/" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Free Trial</a>
+      <a href="/request-demo/" class="btn-hero btn-hero-outline">Request Demo</a>
     </div>
   </div>
 </section>

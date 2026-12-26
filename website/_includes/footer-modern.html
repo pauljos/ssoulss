@@ -1,43 +1,38 @@
-<footer class="modern-footer">
-  <div class="footer-container">
-    <div class="footer-section">
-      <h4>Product</h4>
-      <ul>
-        <li><a href="/souldoc/">Souldoc</a></li>
-        <li><a href="/texa/">Texa</a></li>
-        <li><a href="/soulshs/">SoulsHS</a></li>
-        <li><a href="/soulmodel/">SoulModel</a></li>
-        <li><a href="/soulvault/">SoulVault</a></li>
-        <li><a href="/bookly/">Bookly</a></li>
-        <li><a href="/product-stack/">All Products</a></li>
-        <li><a href="/request-demo/">Request Demo</a></li>
-      </ul>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="/"><img src="/assets/images/mark.svg" alt="" width="34" height="34">{{ site.title }}</a>
+      <p>{{ site.tagline }}</p>
+      <p>Kochi and London</p>
+      <label class="region" hidden>
+        <span>Region for seasonal theme</span>
+        <select id="region"><option value="">Automatic</option></select>
+      </label>
     </div>
-    <div class="footer-section">
-      <h4>Services</h4>
-      <ul>
-        <li><a href="/consulting/">Consulting</a></li>
-        <li><a href="/consulting/">Custom Development</a></li>
-        <li><a href="/consulting/">Cloud Migration</a></li>
-      </ul>
-    </div>
-    <div class="footer-section">
-      <h4>Company</h4>
-      <ul>
-        <li><a href="/about/">About Us</a></li>
-        <li><a href="/contact/">Contact Us</a></li>
-      </ul>
-    </div>
-    <div class="footer-section">
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/policies/privacy/">Privacy Policy</a></li>
-        <li><a href="/policies/terms/">Terms of Service</a></li>
-        <li><a href="/policies/cookies/">Cookies</a></li>
-      </ul>
-    </div>
+    <nav aria-label="Products">
+      <h2>Products</h2>
+      <a href="/docaround/">DocAround</a>
+      <a href="/bookly/">Bookly</a>
+      <a href="/texa/">Texa</a>
+      <a href="/soulmodel/">SoulModel</a>
+      <a href="/soulvault/">SoulVault</a>
+      <a href="/soulshs/">SoulsHS</a>
+    </nav>
+    <nav aria-label="Company">
+      <h2>Company</h2>
+      <a href="/about/">About</a>
+      <a href="/consulting/">Consulting</a>
+      <a href="/locations/">Locations</a>
+      <a href="/contact/">Contact</a>
+      <a href="/request-demo/">Request a demo</a>
+    </nav>
+    <nav aria-label="Legal">
+      <h2>Legal</h2>
+      <a href="/policies/privacy/">Privacy policy</a>
+      <a href="/policies/terms/">Terms of service</a>
+      <a href="/policies/cookies/">Cookie policy</a>
+      <a href="/delete-request/">Your data requests</a>
+    </nav>
   </div>
-  <div class="footer-bottom">
-    <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
-  </div>
+  <p class="footer-note">&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
 </footer>

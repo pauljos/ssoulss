@@ -2,75 +2,33 @@
 layout: page-modern
 title: Contact
 permalink: /contact/
+description: "Tell SSoulSS about your project. Our teams in Kochi and London reply within two business days."
 ---
 
-<!-- Page Hero -->
 <section class="page-hero">
+  <div class="rosette" data-rosette></div>
   <div class="page-hero-content">
-    <h1>Get in Touch</h1>
-    <p>Let's discuss your project. We typically respond within 2 business days.</p>
+    <h1>Let's talk about your project</h1>
+    <p>Send us a short outline. We usually reply within two business days.</p>
   </div>
 </section>
 
-<!-- Main Content -->
-<div class="page-content">
-  <!-- Contact Form Section -->
-  <div class="content-section">
-    <div class="contact-form">
-      <h2 class="section-title" style="text-align: center;">Send us a message</h2>
-      <form action="https://formspree.io/f/xanrgpld" method="POST" aria-label="Contact form">
-        <div class="form-group">
-          <label for="name">Name *</label>
-          <input id="name" name="name" type="text" required />
-        </div>
-
-        <div class="form-group">
-          <label for="email">Work Email *</label>
-          <input id="email" name="email" type="email" required />
-        </div>
-
-        <div class="form-group">
-          <label for="company">Company</label>
-          <input id="company" name="company" type="text" />
-        </div>
-
-        <div class="form-group">
-          <label for="message">Message *</label>
-          <textarea id="message" name="message" rows="6" required></textarea>
-        </div>
-
-        <div style="text-align: center;">
-          <button type="submit" class="form-submit">Send Message</button>
-        </div>
-      </form>
+<div class="page-content form-layout">
+  <form class="form" action="https://formspree.io/f/xanrgpld" method="POST">
+    <input type="hidden" name="_subject" value="Website contact form">
+    <div class="form-row">
+      <div class="form-group"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div class="form-group"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
     </div>
-  </div>
-
-  <!-- Locations Section -->
-  <div class="content-section">
-    <h2 class="section-title" style="text-align: center;">Our Locations</h2>
-    <p style="text-align: center; color: #64748b; max-width: 700px; margin: 0 auto 48px;">We operate with distributed teams and local delivery in key regions.</p>
-    <div class="grid-2">
-      <div class="card-modern" style="text-align: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border: none;">
-        <span class="card-icon">🇮🇳</span>
-        <h3 style="color: white; font-size: 24px;">India</h3>
-        <p style="color: rgba(255, 255, 255, 0.9); font-size: 16px;">Engineering hub in Kochi<br/>Local delivery & technical excellence</p>
-      </div>
-      <div class="card-modern" style="text-align: center; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; border: none;">
-        <span class="card-icon">🇬🇧</span>
-        <h3 style="color: white; font-size: 24px;">United Kingdom</h3>
-        <p style="color: rgba(255, 255, 255, 0.9); font-size: 16px;">Client services in London<br/>Enterprise partnerships & support</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Business Hours -->
-  <div class="content-section">
-    <div class="card-modern" style="max-width: 600px; margin: 0 auto; text-align: center;">
-      <span class="card-icon">⏰</span>
-      <h3>Business Hours</h3>
-      <p>Monday to Friday, 09:00 — 18:00 (Local Time)</p>
-      <p style="margin-top: 16px; font-size: 14px; color: #64748b;">For urgent requests, please mark your message as "Urgent" and we'll prioritize your inquiry.</p>
-    </div>
-  </div>
+    <div class="form-group"><label for="company">Company (optional)</label><input id="company" name="company" autocomplete="organization"></div>
+    <div class="form-group"><label for="message">How can we help?</label><textarea id="message" name="message" rows="6" required></textarea></div>
+    <p>We use these details only to reply to you. See our <a href="/policies/privacy/">privacy policy</a>.</p>
+    <button type="submit" class="form-submit">Send message</button>
+  </form>
+  <aside class="side-notes">
+    <div><h2>Kochi, India</h2><p>Engineering and delivery</p></div>
+    <div><h2>London, United Kingdom</h2><p>Client services and partnerships</p></div>
+    <div><h2>Hours</h2><p>Monday to Friday, 09:00 to 18:00 local time. If it is urgent, write "Urgent" in your message and we'll look at it first.</p></div>
+    <div><h2>Your personal data</h2><p>To see, correct or delete data we hold about you, use the <a href="/delete-request/">data request form</a>.</p></div>
+  </aside>
 </div>

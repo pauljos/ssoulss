@@ -1,42 +1,26 @@
 ---
 layout: product-page
-title: Souldoc
-permalink: /souldoc/
+title: DocAround
+permalink: /docaround/
+redirect_from: /souldoc/
+description: "DocAround lets patients book doctors and hospitals in minutes without an account, and gives providers one dashboard for schedules, bookings and patients."
 ---
 
 <!-- Hero Section -->
 <section class="product-hero">
+  <div class="rosette" data-rosette></div>
   <div class="hero-container">
     <div class="hero-content">
-      <div class="hero-badges">
-        <span class="hero-badge">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
-            <path d="M3 15a4 4 0 0 0 4 4h9a5 5 0 0 1-1.9-3.9A5 5 0 0 1 20 9.1a5 5 0 0 1-3.9-1.2A4 4 0 0 0 7 3H3v12Z" fill="#60A5FA" stroke="#3B82F6"/>
-          </svg>
-          Cloud Hosted
-        </span>
-        <span class="hero-badge">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 4px;">
-            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" fill="#F97316" stroke="#EA580C"/>
-            <circle cx="12" cy="10" r="3" fill="#FFF" stroke="#EA580C"/>
-          </svg>
-          Available in India
-        </span>
-      </div>
-      <h1>Healthcare workflow platform that works</h1>
-      <p>Secure appointment booking, electronic prescriptions, and patient management built for modern clinics with enterprise-grade security.</p>
+      <p class="product-name">DocAround</p>
+      <h1>Book a doctor in minutes, no account needed</h1>
+      <p>Patients search doctors and hospitals nearby, choose a time and confirm with a one-time code sent to their mobile. Providers run schedules, bookings and patients from one dashboard.</p>
       <div class="hero-buttons">
-        <a href="https://docsapp-b7430.web.app/" target="_blank" class="btn-hero btn-hero-white">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 6px;">
-            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4m-5-4 5-5-5-5m5 5H3"/>
-          </svg>
-          Open App Now →
-        </a>
+        <a href="https://docsapp-b7430.web.app/" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open DocAround</a>
         <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
     <div class="hero-image">
-      <img src="/assets/souldoc/wider_tablet.png" alt="Souldoc Dashboard" />
+      <img src="/assets/docaround/home.webp" width="1400" height="604" alt="DocAround home page: book a doctor in minutes, no account needed" />
     </div>
   </div>
 </section>
@@ -92,15 +76,15 @@ permalink: /souldoc/
           </svg>
         </div>
         <h3>Enterprise Security</h3>
-        <p>HIPAA-ready architecture with end-to-end encryption and role-based access control. Your data is always protected.</p>
+        <p>Encryption in transit, role-based access control and secure sign-in help keep patient information private.</p>
       </div>
       <div class="feature-box">
-        <div class="feature-icon">📱</div>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
         <h3>Mobile Ready</h3>
         <p>Access from any device - desktop, tablet, or mobile. Responsive design ensures optimal experience everywhere.</p>
       </div>
       <div class="feature-box">
-        <div class="feature-icon">🔄</div>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--d)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 0 1 14-4l2 2M20 4v4h-4M20 14a8 8 0 0 1-14 4l-2-2M4 20v-4h4"/></svg></div>
         <h3>Seamless Integration</h3>
         <p>Connect with calendar systems, messaging platforms, and payment gateways. Integrate with your existing workflow.</p>
       </div>
@@ -112,17 +96,11 @@ permalink: /souldoc/
 <section class="gallery-section">
   <div class="section-container">
     <h2 class="section-title">See it in action</h2>
-    <p class="section-subtitle">Intuitive interface designed for healthcare professionals</p>
+    <p class="section-subtitle">Simple for patients, and quick for the front desk.</p>
     <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="/assets/souldoc/phone.png" alt="Mobile booking interface" />
-      </div>
-      <div class="gallery-item">
-        <img src="/assets/souldoc/phone_register.png" alt="Patient registration" />
-      </div>
-      <div class="gallery-item">
-        <img src="/assets/souldoc/wider_tablet.png" alt="Dashboard view" />
-      </div>
+      <div class="gallery-item"><img src="/assets/docaround/phone-home.webp" width="720" height="1476" loading="lazy" alt="DocAround on a phone, with buttons to book an appointment or sign in as a provider" /></div>
+      <div class="gallery-item"><img src="/assets/docaround/phone-book.webp" width="720" height="1476" loading="lazy" alt="Booking an appointment by choosing a hospital or doctor by location" /></div>
+      <div class="gallery-item"><img src="/assets/docaround/phone-signin.webp" width="720" height="1476" loading="lazy" alt="Sign-in screen for doctors and hospitals" /></div>
     </div>
   </div>
 </section>
@@ -134,36 +112,36 @@ permalink: /souldoc/
     <div class="faq-container">
       <div class="faq-item">
         <button class="faq-question">
-          <span>What is Souldoc and who is it for?</span>
+          <span>What is DocAround and who is it for?</span>
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
           <div class="faq-answer-content">
-            <p>Souldoc is a comprehensive healthcare workflow platform designed for modern clinics, hospitals, and healthcare providers. It streamlines appointment booking, patient management, electronic prescriptions, and medical records with enterprise-grade security and compliance.</p>
+            <p>DocAround is a comprehensive healthcare workflow platform designed for modern clinics, hospitals, and healthcare providers. It streamlines appointment booking, patient management, electronic prescriptions, and medical records with enterprise-grade security and compliance.</p>
           </div>
         </div>
       </div>
       
       <div class="faq-item">
         <button class="faq-question">
-          <span>Is Souldoc secure and HIPAA compliant?</span>
+          <span>Is DocAround secure and HIPAA compliant?</span>
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
           <div class="faq-answer-content">
-            <p>Souldoc is built with security-first architecture featuring end-to-end encryption, secure authentication, role-based access control, and regular security audits. We comply with local Indian healthcare data protection standards. <strong>Please note: HIPAA compliance certification is currently in progress and not yet achieved.</strong> For enterprise deployments requiring HIPAA compliance, please contact our team to discuss timelines and requirements.</p>
+            <p>DocAround is built with security-first architecture featuring end-to-end encryption, secure authentication, role-based access control, and regular security audits. We comply with local Indian healthcare data protection standards. <strong>Please note: HIPAA compliance certification is currently in progress and not yet achieved.</strong> For enterprise deployments requiring HIPAA compliance, please contact our team to discuss timelines and requirements.</p>
           </div>
         </div>
       </div>
       
       <div class="faq-item">
         <button class="faq-question">
-          <span>Can I integrate Souldoc with my existing systems?</span>
+          <span>Can I integrate DocAround with my existing systems?</span>
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
           <div class="faq-answer-content">
-            <p>Absolutely! Souldoc offers seamless integrations with popular calendar systems (Google Calendar, Outlook), messaging platforms, payment gateways, and enterprise systems through our API. We also provide custom integration support for enterprise clients.</p>
+            <p>Absolutely! DocAround offers seamless integrations with popular calendar systems (Google Calendar, Outlook), messaging platforms, payment gateways, and enterprise systems through our API. We also provide custom integration support for enterprise clients.</p>
           </div>
         </div>
       </div>
@@ -175,7 +153,7 @@ permalink: /souldoc/
         </button>
         <div class="faq-answer">
           <div class="faq-answer-content">
-            <p>Souldoc offers flexible pricing based on your clinic size and needs. We have plans for solo practitioners, small clinics, and large healthcare organizations. Contact our sales team for a customized quote and demo tailored to your requirements.</p>
+            <p>DocAround offers flexible pricing based on your clinic size and needs. We have plans for solo practitioners, small clinics, and large healthcare organizations. Contact our sales team for a customized quote and demo tailored to your requirements.</p>
           </div>
         </div>
       </div>
@@ -187,14 +165,14 @@ permalink: /souldoc/
         </button>
         <div class="faq-answer">
           <div class="faq-answer-content">
-            <p>Yes! We provide comprehensive onboarding training for your team, detailed documentation, video tutorials, and 24/7 customer support. Our dedicated support team is always ready to help you make the most of Souldoc.</p>
+            <p>Yes! We provide comprehensive onboarding training for your team, detailed documentation, video tutorials, and 24/7 customer support. Our dedicated support team is always ready to help you make the most of DocAround.</p>
           </div>
         </div>
       </div>
       
       <div class="faq-item">
         <button class="faq-question">
-          <span>Can I try Souldoc before committing?</span>
+          <span>Can I try DocAround before committing?</span>
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-answer">
@@ -209,16 +187,12 @@ permalink: /souldoc/
 
 <!-- CTA Section -->
 <section class="cta-section">
+  <div class="rosette" data-rosette></div>
   <div class="cta-container">
     <h2>Ready to transform your practice?</h2>
-    <p>Join healthcare providers already using Souldoc to deliver better patient care.</p>
+    <p>Join healthcare providers already using DocAround to deliver better patient care.</p>
     <div class="hero-buttons">
-      <a href="https://docsapp-b7430.web.app/" target="_blank" class="btn-hero btn-hero-white">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 6px;">
-          <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4m-5-4 5-5-5-5m5 5H3"/>
-        </svg>
-        Open App Now →
-      </a>
+      <a href="https://docsapp-b7430.web.app/" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open DocAround</a>
       <a href="/contact/" class="btn-hero btn-hero-outline">Talk to Sales</a>
     </div>
   </div>
