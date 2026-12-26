@@ -5,10 +5,11 @@
 #   1. `force` below, if set
 #   2. the first entry in `events` that matches BOTH today's date and the
 #      visitor's country
-#   3. otherwise the season for their part of the world (see `climates`)
+#   3. otherwise the season for their part of the world (see `climates`),
+#      e.g. rain, winter or summer. Every country in the world has one.
 #
-# The country comes from the visitor's time zone, or from the region they pick
-# in the footer. Nothing is sent to a location service.
+# The country comes from the visitor's time zone, or from the country they pick
+# in the menu. Nothing is sent to a location service.
 #
 # Preview any combination with the address bar:
 #   /?country=IN&date=2027-10-29     /?country=AU&date=2027-07-01
@@ -36,19 +37,20 @@ groups:
 #   dates         moving festivals: one date per year, plus days `before` / `after`
 #   hijri         Islamic calendar MM-DD, worked out by the browser every year
 #   weekday       e.g. 4th Thursday of November
+# `label`, `title`, `text`, `native` and `colors` replace the theme's own when given.
 # `countries` is a list of codes and/or group names; leave it out for everywhere.
 events:
   # National days
-  - { theme: national, from: "01-26", to: "01-26", countries: [IN], label: "Happy Republic Day", colors: { a: "#ff9f45", b: "#ffffff", c: "#5fd08a", bg: "#0b2a5b", bg2: "#174a8c" } }
-  - { theme: national, from: "08-14", to: "08-15", countries: [IN], label: "Happy Independence Day", colors: { a: "#ff9f45", b: "#ffffff", c: "#5fd08a", bg: "#0b2a5b", bg2: "#174a8c" } }
-  - { theme: kerala, from: "10-31", to: "11-02", countries: [IN, AE], label: "Happy Kerala Piravi" }
-  - { theme: national, from: "11-03", to: "11-03", countries: [AE], label: "Happy UAE Flag Day", colors: { a: "#ffffff", b: "#ff5a5f", c: "#4cc98a", bg: "#0c3b2a", bg2: "#14593f" } }
-  - { theme: national, from: "12-02", to: "12-03", countries: [AE], label: "Happy Eid Al Etihad", colors: { a: "#ffffff", b: "#ff5a5f", c: "#4cc98a", bg: "#0c3b2a", bg2: "#14593f" } }
-  - { theme: national, from: "09-23", to: "09-23", countries: [SA], label: "Happy National Day", colors: { a: "#ffffff", b: "#8fe0b0", c: "#d9f5e4", bg: "#04452b", bg2: "#0a6a43" } }
-  - { theme: national, from: "12-18", to: "12-18", countries: [QA], label: "Happy National Day", colors: { a: "#ffffff", b: "#e7a3b8", c: "#f6dfe6", bg: "#5a0f2c", bg2: "#8a1a45" } }
-  - { theme: national, from: "07-02", to: "07-04", countries: [US], label: "Happy Fourth of July", colors: { a: "#ffffff", b: "#ff6b6f", c: "#8fb8ff", bg: "#122a5c", bg2: "#1f4696" } }
-  - { theme: national, from: "07-01", to: "07-01", countries: [CA], label: "Happy Canada Day", colors: { a: "#ffffff", b: "#ff8a8d", c: "#ffd6d7", bg: "#7d1118", bg2: "#ad1c25" } }
-  - { theme: national, from: "08-09", to: "08-09", countries: [SG], label: "Happy National Day", colors: { a: "#ffffff", b: "#ff8a8d", c: "#ffd6d7", bg: "#7d1118", bg2: "#ad1c25" } }
+  - { theme: national, from: "01-26", to: "01-26", countries: [IN], label: "Happy Republic Day", colors: { a: "#ff9f45", b: "#ffffff", c: "#5fd08a", bg: "#0b2a5b", bg2: "#174a8c", d: "#174a8c" } }
+  - { theme: national, from: "08-14", to: "08-15", countries: [IN], label: "Happy Independence Day", colors: { a: "#ff9f45", b: "#ffffff", c: "#5fd08a", bg: "#0b2a5b", bg2: "#174a8c", d: "#174a8c" } }
+  - { theme: kerala, from: "10-31", to: "11-02", countries: [IN, AE], label: "Happy Kerala Piravi", native: ["കേരളപ്പിറവി ആശംസകൾ", ml] }
+  - { theme: national, from: "11-03", to: "11-03", countries: [AE], label: "Happy UAE Flag Day", colors: { a: "#ffffff", b: "#ff5a5f", c: "#4cc98a", bg: "#0c3b2a", bg2: "#14593f", d: "#14593f" } }
+  - { theme: national, from: "12-02", to: "12-03", countries: [AE], label: "Happy Eid Al Etihad", native: ["عيد الاتحاد", ar], colors: { a: "#ffffff", b: "#ff5a5f", c: "#4cc98a", bg: "#0c3b2a", bg2: "#14593f", d: "#14593f" } }
+  - { theme: national, from: "09-23", to: "09-23", countries: [SA], label: "Happy National Day", colors: { a: "#ffffff", b: "#8fe0b0", c: "#d9f5e4", bg: "#04452b", bg2: "#0a6a43", d: "#0a6a43" } }
+  - { theme: national, from: "12-18", to: "12-18", countries: [QA], label: "Happy National Day", colors: { a: "#ffffff", b: "#e7a3b8", c: "#f6dfe6", bg: "#5a0f2c", bg2: "#8a1a45", d: "#8a1a45" } }
+  - { theme: national, from: "07-02", to: "07-04", countries: [US], label: "Happy Fourth of July", colors: { a: "#ffffff", b: "#ff6b6f", c: "#8fb8ff", bg: "#122a5c", bg2: "#1f4696", d: "#1f4696" } }
+  - { theme: national, from: "07-01", to: "07-01", countries: [CA], label: "Happy Canada Day", colors: { a: "#ffffff", b: "#ff8a8d", c: "#ffd6d7", bg: "#7d1118", bg2: "#ad1c25", d: "#ad1c25" } }
+  - { theme: national, from: "08-09", to: "08-09", countries: [SG], label: "Happy National Day", colors: { a: "#ffffff", b: "#ff8a8d", c: "#ffd6d7", bg: "#7d1118", bg2: "#ad1c25", d: "#ad1c25" } }
 
   # Islamic calendar
   - { theme: eid, hijri: { from: "10-01", to: "10-03" }, countries: [ramadan, IN, SG] }
@@ -78,50 +80,111 @@ events:
   # Nearly everywhere
   - { theme: valentine, from: "02-11", to: "02-14", except: [no_christmas] }
   - { theme: xmas, from: "12-01", to: "12-26", except: [no_christmas] }
+  # Everywhere else in the last week before New Year, so no country is left out
+  - { theme: festive, from: "12-18", to: "12-26" }
   - { theme: newyear, from: "12-27", to: "01-05" }
+
+  # Worldwide days: shown in every country unless a local event above matches
+  - { theme: spring, from: "03-08", to: "03-08", label: "International Women's Day", title: ["Here's to the women", "building what's next."], text: "Today we celebrate the women who design, build, lead and care, in our teams and in yours." }
+  - { theme: earth, from: "04-22", to: "04-22" }
 
 # ── Seasons, when no event matches ──
 # One theme per month, January to December.
 climates:
-  north:    [winter, winter, spring, spring, spring, summer, summer, summer, autumn, autumn, autumn, winter]
-  south:    [summer, summer, autumn, autumn, autumn, winter, winter, winter, spring, spring, spring, summer]
-  kerala:   [kerala, kerala, summer, summer, summer, monsoon, monsoon, monsoon, monsoon, kerala, kerala, kerala]
-  monsoon:  [default, default, summer, summer, summer, monsoon, monsoon, monsoon, monsoon, default, default, default]
-  gulf:     [dunes, dunes, dunes, dunes, summer, summer, summer, summer, summer, summer, dunes, dunes]
-  tropical: [default, default, default, default, default, default, default, default, default, default, default, default]
+  north:         [winter, winter, spring, spring, spring, summer, summer, summer, autumn, autumn, autumn, winter]
+  south:         [summer, summer, autumn, autumn, autumn, winter, winter, winter, spring, spring, spring, summer]
+  # India follows Kerala: hot from March, rain from June to October
+  kerala:        [kerala, kerala, summer, summer, summer, monsoon, monsoon, monsoon, monsoon, monsoon, kerala, kerala]
+  south_asia:    [winter, winter, spring, summer, summer, monsoon, monsoon, monsoon, monsoon, autumn, autumn, winter]
+  gulf:          [dunes, dunes, dunes, dunes, summer, summer, summer, summer, summer, summer, dunes, dunes]
+  # Tropics: rainy and sunny halves of the year
+  rain_mid_year: [summer, summer, summer, summer, monsoon, monsoon, monsoon, monsoon, monsoon, monsoon, summer, summer]
+  rain_year_end: [monsoon, monsoon, summer, summer, summer, summer, summer, summer, summer, summer, monsoon, monsoon]
+  # East Africa: long rains March to May, short rains October to December
+  rain_twice:    [summer, summer, monsoon, monsoon, monsoon, summer, summer, summer, summer, monsoon, monsoon, monsoon]
+  # The global look, used only when the country cannot be worked out
+  unknown:       [default, default, default, default, default, default, default, default, default, default, default, default]
 
 # Any country not listed uses `north`.
 climate_countries:
   kerala: [IN]
   south: [AU, NZ, ZA, AR, CL, UY, PY, BR, BO, NA, BW, ZW, ZM, MZ, MG, LS, SZ, MW, RE, MU, NC, NF, FK]
-  monsoon: [BD, NP, LK, MM, BT]
+  south_asia: [BD, NP, BT]
   gulf: [AE, SA, QA, KW, BH, OM, YE]
-  tropical: [SG, MY, ID, PH, TH, VN, KH, LA, BN, TL, PG, FJ, WS, TO, SB, VU, MV, SC, KE, TZ, UG, RW, BI, NG, GH, CI, SN, GM, SL, LR, TG, BJ, CM, GA, CG, CD, AO, ET, SO, DJ, EC, CO, VE, PE, GY, SR, PA, CR, NI, HN, SV, GT, BZ, JM, TT, BB, LC, GD, VC, DO, HT, CU, PR]
+  rain_mid_year: [LK, MV, MM, TH, VN, KH, LA, PH, NG, GH, CI, SN, GM, SL, LR, TG, BJ, CM, CO, VE, PA, CR, NI, HN, SV, GT, BZ, JM, TT, BB, LC, GD, VC, DO, HT, CU, PR, ET]
+  rain_year_end: [SG, MY, ID, BN, TL, PG, FJ, WS, TO, SB, VU, SC, AO, PE, EC, CD]
+  rain_twice: [KE, TZ, UG, RW, BI, SO, GA, CG]
+
+# ── Greetings in the visitor's own language ──
+# Shown above the headline and in the footer. `xmas` and `newyear` replace the
+# welcome on those days. A theme or event can carry its own with `native`,
+# e.g. Onam. Countries not listed see "Welcome",
+# or just the festival's own greeting.
+greetings:
+  ml: { welcome: "സ്വാഗതം", xmas: "ക്രിസ്മസ് ആശംസകൾ", newyear: "പുതുവത്സര ആശംസകൾ", countries: [IN] }
+  ar: { welcome: "أهلاً وسهلاً", xmas: "عيد ميلاد مجيد", newyear: "سنة جديدة سعيدة", countries: [AE, SA, QA, KW, BH, OM, YE, JO, IQ, LB, SY, PS, EG, LY, TN, DZ, MA, SD, MR] }
+  fr: { welcome: "Bienvenue", xmas: "Joyeux Noël", newyear: "Bonne année", countries: [FR, MC, SN, CI, BJ, TG, GA, CG, CD, ML, BF, NE, GN, HT, NC, PF, GP, MQ, RE] }
+  de: { welcome: "Willkommen", xmas: "Frohe Weihnachten", newyear: "Frohes neues Jahr", countries: [DE, AT, CH, LI] }
+  es: { welcome: "Bienvenidos", xmas: "Feliz Navidad", newyear: "Feliz Año Nuevo", countries: [ES, MX, AR, CO, CL, PE, VE, EC, GT, CU, BO, DO, HN, PY, SV, NI, CR, PA, UY, PR] }
+  pt: { welcome: "Bem-vindos", xmas: "Feliz Natal", newyear: "Feliz Ano Novo", countries: [PT, BR, AO, MZ, CV] }
+  it: { welcome: "Benvenuti", xmas: "Buon Natale", newyear: "Buon anno", countries: [IT, SM, VA] }
+  nl: { welcome: "Welkom", xmas: "Vrolijk kerstfeest", newyear: "Gelukkig nieuwjaar", countries: [NL, BE, SR] }
+  pl: { welcome: "Witamy", xmas: "Wesołych Świąt", newyear: "Szczęśliwego Nowego Roku", countries: [PL] }
+  sv: { welcome: "Välkommen", xmas: "God jul", newyear: "Gott nytt år", countries: [SE] }
+  da: { welcome: "Velkommen", xmas: "Glædelig jul", newyear: "Godt nytår", countries: [DK] }
+  nb: { welcome: "Velkommen", xmas: "God jul", newyear: "Godt nytt år", countries: ["NO"] }
+  fi: { welcome: "Tervetuloa", xmas: "Hyvää joulua", newyear: "Hyvää uutta vuotta", countries: [FI] }
+  el: { welcome: "Καλώς ήρθατε", xmas: "Καλά Χριστούγεννα", newyear: "Καλή χρονιά", countries: [GR, CY] }
+  cs: { welcome: "Vítejte", xmas: "Veselé Vánoce", newyear: "Šťastný nový rok", countries: [CZ] }
+  hu: { welcome: "Üdvözöljük", xmas: "Boldog karácsonyt", newyear: "Boldog új évet", countries: [HU] }
+  ro: { welcome: "Bine ați venit", xmas: "Crăciun fericit", newyear: "La mulți ani", countries: [RO, MD] }
+  tr: { welcome: "Hoş geldiniz", newyear: "Mutlu yıllar", countries: [TR] }
+  uk: { welcome: "Ласкаво просимо", xmas: "З Різдвом", newyear: "З Новим роком", countries: [UA] }
+  ru: { welcome: "Добро пожаловать", newyear: "С Новым годом", countries: [RU, BY] }
+  he: { welcome: "ברוכים הבאים", countries: [IL] }
+  fa: { welcome: "خوش آمدید", countries: [IR] }
+  ur: { welcome: "خوش آمدید", newyear: "نیا سال مبارک", countries: [PK] }
+  bn: { welcome: "স্বাগতম", countries: [BD] }
+  ne: { welcome: "स्वागत छ", countries: [NP] }
+  si: { welcome: "ආයුබෝවන්", countries: [LK] }
+  zh-Hans: { welcome: "欢迎", xmas: "圣诞快乐", newyear: "新年快乐", countries: [CN] }
+  zh-Hant: { welcome: "歡迎", xmas: "聖誕快樂", newyear: "新年快樂", countries: [TW, HK, MO] }
+  ja: { welcome: "ようこそ", xmas: "メリークリスマス", countries: [JP] }
+  ko: { welcome: "환영합니다", xmas: "메리 크리스마스", newyear: "새해 복 많이 받으세요", countries: [KR] }
+  th: { welcome: "ยินดีต้อนรับ", xmas: "สุขสันต์วันคริสต์มาส", newyear: "สวัสดีปีใหม่", countries: [TH] }
+  vi: { welcome: "Chào mừng", xmas: "Giáng sinh vui vẻ", newyear: "Chúc mừng năm mới", countries: [VN] }
+  id: { welcome: "Selamat datang", xmas: "Selamat Natal", newyear: "Selamat Tahun Baru", countries: [ID] }
+  ms: { welcome: "Selamat datang", xmas: "Selamat Hari Krismas", newyear: "Selamat Tahun Baru", countries: [MY, BN] }
+  fil: { welcome: "Maligayang pagdating", xmas: "Maligayang Pasko", newyear: "Manigong Bagong Taon", countries: [PH] }
+  sw: { welcome: "Karibu", xmas: "Krismasi Njema", newyear: "Heri ya Mwaka Mpya", countries: [KE, TZ] }
 
 # ── The themes ──
 # bg, bg2   hero background (dark, white text sits on it)
 # a, b, c   accents: a is also the main button colour
 # d         accent for links and buttons on white pages (dark)
+# native    greeting in the festival's own language: [words, language code]
 # title     [plain part, highlighted part]
 themes:
   default:      { bg: "#10372e", bg2: "#23614f", a: "#ecb94b", b: "#8cc7b1", c: "#fbf6ea", d: "#17483b", label: "", title: ["Enterprise software,", "built with soul."], text: "We design and build AI-powered products for healthcare, apparel, safety, scheduling and data, and help teams ship their own.", cta: "Start your project" }
-  winter:       { bg: "#17324d", bg2: "#2b5a80", a: "#9fe0ff", b: "#eaf6ff", c: "#6fa8d6", d: "#1d5a8a", label: "Winter", title: ["Steady systems", "for any climate."], text: "When the weather turns, your business keeps moving, on enterprise software built to run smoothly all year round.", cta: "Start your project" }
-  spring:       { bg: "#4a1942", bg2: "#7d2e63", a: "#ffb3cf", b: "#ffe08a", c: "#b7e3a1", d: "#a12d6b", label: "Spring", title: ["Fresh ideas,", "ready to grow."], text: "A good season to start something new. We take products from first sketch to production, and stay to help them grow.", cta: "Plant an idea" }
+  winter:       { bg: "#1b3a63", bg2: "#3d74a3", a: "#bdeaff", b: "#eaf6ff", c: "#6fa8d6", d: "#1d5a8a", label: "Winter", title: ["Steady systems", "for any climate."], text: "When the weather turns, your business keeps moving, on enterprise software built to run smoothly all year round.", cta: "Start your project" }
+  spring:       { bg: "#5a2a78", bg2: "#a03f86", a: "#ffc0d8", b: "#ffe08a", c: "#b7e3a1", d: "#a12d6b", label: "Spring", title: ["Fresh ideas,", "ready to grow."], text: "A good season to start something new. We take products from first sketch to production, and stay to help them grow.", cta: "Plant an idea" }
   summer:       { bg: "#0a4c86", bg2: "#0f78b8", a: "#ffd23f", b: "#ff8a5c", c: "#9be7ff", d: "#0b62a3", label: "Summer", title: ["Bright ideas", "for long days."], text: "From healthcare to apparel ERP, software that keeps your business cool when everything else heats up.", cta: "Start your project" }
   autumn:       { bg: "#4a2012", bg2: "#7d3a16", a: "#ffab4a", b: "#e2583e", c: "#f6dfa4", d: "#9a4313", label: "Autumn", title: ["Harvest the value", "in your data."], text: "Enterprise software and data engineering built for the long haul, with results you can measure this quarter.", cta: "Start your project" }
   monsoon:      { bg: "#0f3f45", bg2: "#17666b", a: "#8ff0d2", b: "#5fc4d9", c: "#e6fff6", d: "#0f6b6b", label: "Monsoon", title: ["Come rain or shine,", "it just works."], text: "Dependable software for clinics, factories and growing teams, whatever the weather is doing outside.", cta: "Start your project" }
-  kerala:       { bg: "#123f1f", bg2: "#2a7238", a: "#ffcb52", b: "#9bd67a", c: "#fff8e1", d: "#1d6630", label: "Namaskaram", title: ["Made in Kerala,", "built for the world."], text: "Our engineers in Kochi build AI-powered products for clinics, factories and growing businesses across India and beyond.", cta: "Start your project" }
+  kerala:       { bg: "#0d4a3a", bg2: "#1f7452", a: "#ffcb52", b: "#9bd67a", c: "#fff8e1", d: "#1d6630", label: "Namaskaram", title: ["Made in Kerala,", "built for the world."], text: "Our engineers in Kochi build AI-powered products for clinics, factories and growing businesses across India and beyond.", cta: "Start your project" }
   dunes:        { bg: "#4b2417", bg2: "#8a4526", a: "#ffc774", b: "#f08a5d", c: "#ffe9cf", d: "#94431f", label: "Winter in the Gulf", title: ["Clear skies.", "Ambitious plans."], text: "The best season for building. We help teams across the Emirates and the wider Gulf turn plans into working software.", cta: "Start your project" }
-  xmas:         { bg: "#0f3b2c", bg2: "#17604a", a: "#f4c95d", b: "#ff6b61", c: "#ffffff", d: "#b3262b", label: "Merry Christmas", title: ["The best gift?", "Software people love."], text: "Secure, scalable and built with care. Give your customers something worth unwrapping in the new year.", cta: "Start your project" }
+  xmas:         { bg: "#0c1c44", bg2: "#2b4a8c", a: "#ffcf5c", b: "#ff5f5f", c: "#ffffff", d: "#c4212b", label: "Merry Christmas", title: ["The best gift?", "Software people love."], text: "Secure, scalable and built with care. Give your customers something worth unwrapping in the new year.", cta: "Start your project" }
   newyear:      { bg: "#14123a", bg2: "#2c2670", a: "#ffd166", b: "#ff7fae", c: "#7fe0ff", d: "#4a3fb5", label: "Happy New Year", title: ["New year,", "new possibilities."], text: "Put this year's plans in motion with enterprise software that turns resolutions into releases.", cta: "Start fresh" }
+  festive:      { bg: "#1a2350", bg2: "#33428a", a: "#ffd27a", b: "#a9c4ff", c: "#ffffff", d: "#33428a", label: "Season's greetings", title: ["Wrapping up", "a year well built."], text: "Wherever you are in the world, thank you for being part of our year. We look forward to building with you in the next.", cta: "Start your project" }
+  earth:        { bg: "#0b3b4a", bg2: "#14606b", a: "#a8e06c", b: "#6fd0e0", c: "#f4ffe6", d: "#14606b", label: "Earth Day", title: ["Build more.", "Waste less."], text: "Lean software, less paper and better use of resources. Good engineering can be kinder to the planet too.", cta: "Start your project" }
   valentine:    { bg: "#5c1030", bg2: "#94204f", a: "#ffb3c6", b: "#ff6f8f", c: "#ffe3ea", d: "#b02252", label: "Happy Valentine's Day", title: ["Build something", "your users will love."], text: "Thoughtful design, careful engineering and products people are glad to come back to.", cta: "Start your project" }
   st-patrick:   { bg: "#0d4a2b", bg2: "#15723f", a: "#b9ea5a", b: "#ffc94d", c: "#f3ffe0", d: "#177a42", label: "Happy St Patrick's Day", title: ["Leave less", "to luck."], text: "Measured pilots, clear metrics and steady delivery, so good results are planned rather than hoped for.", cta: "Start your project" }
-  holi:         { bg: "#43197a", bg2: "#7429b8", a: "#ffd43b", b: "#ff6fb1", c: "#3ddbd9", d: "#7429b8", label: "Happy Holi", title: ["Bring some colour", "to your business."], text: "Celebrate new beginnings with products that are lively to use and serious about the work.", cta: "Start your project" }
-  vishu:        { bg: "#14502c", bg2: "#1f7a3f", a: "#ffd43b", b: "#ffe98a", c: "#fff5c9", d: "#1b6d38", label: "Vishu Ashamsakal", title: ["A golden start", "to the year."], text: "May the first thing you see this year be something wonderful. We would love to help you build it.", cta: "Start fresh" }
-  onam:         { bg: "#123f2a", bg2: "#1d6b3f", a: "#ffb627", b: "#ff7a3d", c: "#fff7d6", d: "#a84600", label: "Happy Onam", title: ["A harvest", "of great ideas."], text: "From our home in Kochi to yours: an abundance of products, nurtured with care, for every kind of business.", cta: "Start your project" }
-  diwali:       { bg: "#3d0f3f", bg2: "#6d1f5e", a: "#ffb636", b: "#ff7f56", c: "#ffe9a8", d: "#8a2372", label: "Happy Diwali", title: ["Light up", "your business."], text: "In the festival of lights, we wish you bright ideas and the right tools to bring them to life.", cta: "Start your project" }
-  ramadan:      { bg: "#0d2b4d", bg2: "#134a73", a: "#f2cc6b", b: "#7fd1c7", c: "#fdf3d0", d: "#14608a", label: "Ramadan Kareem", title: ["Built with patience,", "purpose and care."], text: "Wishing you a peaceful month. Our teams are here with software that looks after the details for you.", cta: "Start your project" }
-  eid:          { bg: "#0e4a43", bg2: "#14705f", a: "#f7cf62", b: "#a9ecd0", c: "#fffbe8", d: "#12705f", label: "Eid Mubarak", title: ["Celebrate", "what you've built."], text: "Warm wishes to you and your family from everyone at SSoulSS.", cta: "Start your project" }
+  holi:         { native: ["होली की शुभकामनाएँ", hi], bg: "#43197a", bg2: "#7429b8", a: "#ffd43b", b: "#ff6fb1", c: "#3ddbd9", d: "#7429b8", label: "Happy Holi", title: ["Bring some colour", "to your business."], text: "Celebrate new beginnings with products that are lively to use and serious about the work.", cta: "Start your project" }
+  vishu:        { native: ["വിഷു ആശംസകൾ", ml], bg: "#5a3a00", bg2: "#8a5c00", a: "#ffdb4d", b: "#ffeb9a", c: "#fff8d8", d: "#875800", label: "Vishu Ashamsakal", title: ["A golden start", "to the year."], text: "May the first thing you see this year be something wonderful. We would love to help you build it.", cta: "Start fresh" }
+  onam:         { native: ["ഓണാശംസകൾ", ml], bg: "#7a240c", bg2: "#a8430f", a: "#ffd24a", b: "#ff9a4d", c: "#fff4cf", d: "#a84600", label: "Happy Onam", title: ["A harvest", "of great ideas."], text: "From our home in Kochi to yours: an abundance of products, nurtured with care, for every kind of business.", cta: "Start your project" }
+  diwali:       { native: ["शुभ दीपावली", hi], bg: "#2a0a3f", bg2: "#6d1f5e", a: "#ffb636", b: "#ff7f56", c: "#ffe9a8", d: "#8a2372", label: "Happy Diwali", title: ["Light up", "your business."], text: "In the festival of lights, we wish you bright ideas and the right tools to bring them to life.", cta: "Start your project" }
+  ramadan:      { native: ["رمضان كريم", ar], bg: "#0d2b4d", bg2: "#134a73", a: "#f2cc6b", b: "#7fd1c7", c: "#fdf3d0", d: "#14608a", label: "Ramadan Kareem", title: ["Built with patience,", "purpose and care."], text: "Wishing you a peaceful month. Our teams are here with software that looks after the details for you.", cta: "Start your project" }
+  eid:          { native: ["عيد مبارك", ar], bg: "#0e4a43", bg2: "#14705f", a: "#f7cf62", b: "#a9ecd0", c: "#fffbe8", d: "#12705f", label: "Eid Mubarak", title: ["Celebrate", "what you've built."], text: "Warm wishes to you and your family from everyone at SSoulSS.", cta: "Start your project" }
   lunar:        { bg: "#7a1020", bg2: "#a81c2c", a: "#ffd166", b: "#ffa58a", c: "#ffe9b8", d: "#a81c2c", label: "Happy Lunar New Year", title: ["A prosperous year", "starts here."], text: "Fresh starts call for solid foundations. Let us help you build the ones your business will grow on.", cta: "Start fresh" }
   halloween:    { bg: "#241236", bg2: "#46216b", a: "#ff9a42", b: "#b48cff", c: "#f2e6ff", d: "#6a35a5", label: "Happy Halloween", title: ["No tricks.", "Just good software."], text: "The only scary thing here is how long you have been putting up with that old spreadsheet.", cta: "Start your project" }
   bonfire:      { bg: "#1b1530", bg2: "#3a2350", a: "#ff9f45", b: "#ff6b74", c: "#ffe082", d: "#a94a0c", label: "Bonfire Night", title: ["Ideas with", "a real spark."], text: "Remember, remember: great products start with one good idea and a team that can carry it through.", cta: "Start your project" }

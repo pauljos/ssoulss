@@ -16,7 +16,7 @@ description: "SSoulSS works from Kochi in India and London in the United Kingdom
 <div class="page-content">
   <div class="grid-2">
     <div class="card-modern"><h2>Kochi, India</h2><p>Our engineering hub. The team here designs, builds and supports our products, with deep experience in healthcare.</p></div>
-    <div class="card-modern"><h2>London, United Kingdom</h2><p>Client services and partnerships. The team here works with enterprise clients across the UK and Europe.</p></div>
+    <div class="card-modern place-london"><h2>London, United Kingdom</h2><p>Client services and partnerships. The team here works with enterprise clients across the UK and Europe.</p></div>
   </div>
   <div class="content-section">
     <h2 class="section-title">Meeting us in person</h2>

@@ -47,7 +47,7 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
       <div class="ps-actions">
         <a href="/bookly/" class="ps-btn ps-btn-primary">Explore Bookly</a>
-        <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Visit Landing</a>
+        <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
       </div>
     </div>
     <div class="ps-visual">
@@ -81,7 +81,7 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
       <div class="ps-actions">
         <a href="/texa/" class="ps-btn ps-btn-primary">View Texa</a>
-        <a href="https://texa-erp-web.onrender.com/landing" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open ERP</a>
+        <a href="https://texa-erp-web.onrender.com/landing" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
       </div>
     </div>
     <div class="ps-visual">
@@ -115,7 +115,7 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
       <div class="ps-actions">
         <a href="/soulmodel/" class="ps-btn ps-btn-primary">Learn More</a>
-        <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
+        <a href="/request-demo/" class="ps-btn ps-btn-secondary">Request a demo</a>
       </div>
     </div>
     <div class="ps-visual">
@@ -159,7 +159,7 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
       <div class="ps-actions">
         <a href="/soulvault/" class="ps-btn ps-btn-primary">Learn More</a>
-        <a href="https://soulvault-u246.onrender.com/" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open Platform</a>
+        <a href="https://soulvault-u246.onrender.com/" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
       </div>
     </div>
     <div class="ps-visual">
@@ -200,7 +200,7 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
       <div class="ps-actions">
         <a href="/soulshs/" class="ps-btn ps-btn-primary">Learn More</a>
-        <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open Dashboard</a>
+        <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
       </div>
     </div>
     <div class="ps-visual">

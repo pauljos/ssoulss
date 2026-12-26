@@ -13,8 +13,8 @@ description: "SoulModel merges source systems into Data Vault or dimensional mod
       <h1>Transform data into intelligence — <br>powered by AI</h1>
       <p>AI-powered platform that merges multiple source systems into unified Data Vault or Dimensional models. Enterprise-grade, lightning-fast, intelligent.</p>
       <div class="hero-buttons">
-        <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Modelling</a>
-        <a href="https://soulmodel-frontend.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-outline">Dashboard</a>
+        <a href="/request-demo/" class="btn-hero btn-hero-white">Request a demo</a>
+        <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
     <div class="hero-image">
@@ -143,8 +143,8 @@ description: "SoulModel merges source systems into Data Vault or dimensional mod
     <h2>Ready to transform your data?</h2>
     <p>Join enterprises using SoulModel to build next-generation data warehouses.</p>
     <div class="hero-buttons">
-      <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Modelling</a>
-      <a href="/request-demo/" class="btn-hero btn-hero-outline">Request Demo</a>
+      <a href="/request-demo/" class="btn-hero btn-hero-white">Request a demo</a>
+      <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
     </div>
   </div>
 </section>

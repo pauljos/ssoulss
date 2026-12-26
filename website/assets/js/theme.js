@@ -69,7 +69,7 @@
     return list.some(function (x) { return x === c || (DATA.groups[x] || []).indexOf(c) > -1; });
   }
   function season(c, d) {
-    var climate = 'north';
+    var climate = c ? 'north' : 'unknown';
     for (var k in DATA.climate_countries) if (DATA.climate_countries[k].indexOf(c) > -1) climate = k;
     return DATA.climates[climate][d.getMonth()];
   }
@@ -117,6 +117,8 @@
     dunes: [['spark', 24, 415, 42, 'c', .7], ['scallop', 16, 330, 132, 'b', .4], ['scallop', 16, 270, 110, 'b', .75, 11.25], ['scallop', 16, 215, 88, 'a', 1], ['kite', 16, 110, 95, 'c', 1], ['tri', 8, 34, 80, 'a', 1]],
     xmas: [['dot', 36, 420, 20, 'a', .8], ['leaf', 36, 290, 110, 'c', .18], ['kite', 16, 250, 130, 'a', 1], ['dot', 16, 262, 34, 'b', 1, 11.25], ['arm', 8, 60, 190, 'c', 1], ['kite', 8, 40, 95, 'b', 1, 22.5]],
     newyear: [['ray', 60, 260, 210, 'a', .7], ['ray', 60, 200, 190, 'b', .6, 3], ['spark', 20, 400, 62, 'c', 1], ['spark', 12, 270, 80, 'a', 1], ['ray', 36, 90, 130, 'c', .9], ['dot', 24, 170, 14, 'b', 1], ['spark', 8, 40, 90, 'a', 1]],
+    festive: [['dot', 48, 430, 14, 'a', .8], ['spark', 24, 350, 74, 'b', .8], ['kite', 12, 215, 160, 'a', 1], ['spark', 12, 250, 74, 'c', 1, 15], ['petal', 12, 110, 110, 'b', 1], ['spark', 12, 40, 80, 'a', 1]],
+    earth: [['dot', 48, 430, 14, 'b', .8], ['leaf', 24, 300, 130, 'a', .45], ['leaf', 12, 185, 170, 'a', 1], ['drop', 12, 215, 100, 'b', 1, 15], ['leaf', 12, 80, 105, 'c', 1], ['dot', 12, 60, 18, 'b', 1]],
     valentine: [['dot', 48, 430, 12, 'a', .7], ['heart', 16, 300, 110, 'b', .55], ['heart', 12, 180, 125, 'a', 1], ['dot', 12, 200, 18, 'c', 1, 15], ['heart', 8, 70, 100, 'b', 1], ['heart', 6, 24, 56, 'c', 1]],
     'st-patrick': [['dot', 36, 430, 14, 'b', .8], ['heart', 12, 300, 125, 'a', .4], ['heart', 9, 190, 150, 'a', 1], ['spark', 9, 270, 70, 'b', 1, 20], ['heart', 3, 20, 160, 'c', 1]],
     holi: [['dot', 24, 400, 52, 'b', .75], ['dot', 24, 340, 40, 'c', .9, 7.5], ['round', 12, 215, 135, 'a', 1], ['round', 12, 150, 120, 'b', 1, 15], ['round', 10, 85, 95, 'c', 1], ['dot', 10, 50, 26, 'a', 1]],
@@ -146,12 +148,13 @@
   }
 
   // ── Apply ────────────────────────────────────────────────────────────────
-  var country, chosen, theme;
+  var country, chosen, theme, preview = null;
   function choose() {
     country = findCountry();
-    chosen = pick(country, today());
+    chosen = preview || pick(country, today());
     theme = DATA.themes[chosen.theme];
     root.setAttribute('data-theme', chosen.theme);
+    root.setAttribute('data-country', country);
     ['bg', 'bg2', 'a', 'b', 'c', 'd'].forEach(function (k) {
       root.style.setProperty('--' + k, (chosen.colors && chosen.colors[k]) || theme[k]);
     });
@@ -161,31 +164,86 @@
   function text(sel, value) {
     document.querySelectorAll(sel).forEach(function (el) { el.textContent = value; el.hidden = !value; });
   }
+  // [words, language code]: the festival's own greeting, or a welcome in the
+  // visitor's language
+  function greeting() {
+    var own = chosen.native || theme.native, g = DATA.greetings, t = chosen.theme;
+    if (t === 'remembrance') return ['', 'en'];
+    if (own) return own;
+    for (var l in g) if (g[l].countries.indexOf(country) > -1) return [g[l][t === 'lunar' ? 'newyear' : t] || g[l].welcome, l];
+    return [Object.keys(chosen).length > 1 ? '' : 'Welcome', 'en']; // English festivals already greet in English
+  }
   function paint() {
+    var hello = greeting();
+    text('[data-hero="native"]', hello[0]);
+    document.querySelectorAll('[data-hero="native"]').forEach(function (el) { el.lang = hello[1]; el.dir = /^(ar|fa|he|ur)$/.test(hello[1]) ? 'rtl' : 'ltr'; });
     document.querySelectorAll('[data-rosette]').forEach(function (el) { el.innerHTML = rosette(chosen.theme); });
     text('[data-hero="label"]', chosen.label || theme.label);
-    text('[data-hero="title"]', theme.title[0]);
-    text('[data-hero="accent"]', theme.title[1]);
-    text('[data-hero="text"]', theme.text);
+    text('[data-hero="wish"]', Object.keys(chosen).length > 1 ? chosen.label || theme.label : ''); // festivals only
+    text('[data-hero="title"]', (chosen.title || theme.title)[0]);
+    text('[data-hero="accent"]', (chosen.title || theme.title)[1]);
+    text('[data-hero="text"]', chosen.text || theme.text);
     text('[data-hero="cta"]', theme.cta);
   }
+  // Everything this country sees in a year: its festivals, then its seasons
+  function occasions(c) {
+    var seen = {}, list = [];
+    DATA.events.forEach(function (ev) {
+      if ((ev.countries && !listed(ev.countries, c)) || (ev.except && listed(ev.except, c))) return;
+      var name = (ev.label || DATA.themes[ev.theme].label).replace(/^Happy /, '');
+      if (!seen[name]) { seen[name] = 1; list.push([name, ev]); }
+    });
+    if (seen['Merry Christmas']) list = list.filter(function (x) { return x[1].theme !== 'festive'; });
+    var seasons = {};
+    for (var m = 0; m < 12; m++) seasons[season(c, new Date(2027, m, 1, 12))] = 1;
+    return [list, Object.keys(seasons).map(function (t) { return [t === 'kerala' ? 'Kerala' : DATA.themes[t].label || 'All year', { theme: t }]; })];
+  }
   function regionPicker() {
-    var sel = document.getElementById('region');
+    var sel = document.getElementById('region'), occ = document.getElementById('occasion');
     if (!sel) return;
-    var names = null;
+    var menu = document.getElementById('region-menu'), panel = document.getElementById('region-panel'), button = menu.querySelector('button');
+    var names = null, options = [];
     try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch (e) {}
-    var name = function (c) { return names ? names.of(c) : c; };
+    function name(c) { return names ? names.of(c) : c; }
+    function group(label, items) {
+      var g = document.createElement('optgroup'); g.label = label;
+      items.forEach(function (x) { g.appendChild(new Option(x[0], x[1])); });
+      return g;
+    }
+    function open(yes) { panel.hidden = !yes; button.setAttribute('aria-expanded', yes); }
+    function refresh() {
+      var label = document.getElementById('region-name');
+      label.textContent = country ? name(country) : 'Country';
+      label.setAttribute('data-code', country); // phones show the short code
+      button.setAttribute('aria-label', 'Country: ' + (country ? name(country) : 'not known') + '. Change country or theme');
+      var o = occasions(country); options = o[0].concat(o[1]);
+      occ.textContent = '';
+      occ.add(new Option('Today', ''));
+      occ.add(group('Festivals and events', o[0].map(function (x, i) { return [x[0], i]; })));
+      occ.add(group('Seasons', o[1].map(function (x, i) { return [x[0], i + o[0].length]; })));
+    }
+    function show() { choose(); paint(); document.dispatchEvent(new Event('themechange')); }
     var auto = fromTimeZone() || fromLanguage();
-    sel.options[0].textContent = 'Automatic' + (auto ? ' (' + name(auto) + ')' : '');
-    Object.keys(ZONES).map(function (c) { return [name(c), c]; })
-      .sort(function (x, y) { return x[0].localeCompare(y[0]); })
-      .forEach(function (x) { sel.add(new Option(x[0], x[1])); });
-    sel.value = valid(saved());
-    sel.parentNode.hidden = false;
+    if (auto) sel.options[0].textContent = 'My country (' + name(auto) + ')';
+    sel.add(group('Popular', ['IN', 'AE', 'GB'].map(function (c) { return [name(c), c]; })));
+    sel.add(group('All countries', Object.keys(ZONES).map(function (c) { return [name(c), c]; })
+      .sort(function (x, y) { return x[0].localeCompare(y[0]); })));
+    sel.value = valid(query.get('country')) || valid(saved());
+    refresh();
+    menu.hidden = false;
+    button.addEventListener('click', function () { open(panel.hidden); });
+    document.addEventListener('click', function (e) { if (!menu.contains(e.target)) open(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { open(false); button.focus(); } });
     sel.addEventListener('change', function () {
       try { sel.value ? localStorage.setItem(STORE, sel.value) : localStorage.removeItem(STORE); } catch (e) {}
       query.delete('country'); query.delete('theme');
-      choose(); paint();
+      preview = null;
+      show(); refresh();
+    });
+    occ.addEventListener('change', function () { // a preview only, never saved
+      query.delete('theme');
+      preview = occ.value === '' ? null : options[+occ.value][1];
+      show();
     });
   }
 
@@ -195,7 +253,9 @@
     // For checking the calendar from the console: SoulTheme.at('IN', '2027-10-29')
     at: function (c, iso) { var p = iso.split('-'); return pick(c, new Date(+p[0], p[1] - 1, +p[2], 12)).theme; },
     get country() { return country; },
-    get theme() { return chosen.theme; }
+    get theme() { return chosen.theme; },
+    get colors() { var o = {}; ['bg', 'bg2', 'a', 'b', 'c', 'd'].forEach(function (k) { o[k] = (chosen.colors && chosen.colors[k]) || theme[k]; }); return o; },
+    get year() { var d = today(); return d.getFullYear() + (d.getMonth() ? 1 : 0); }
   };
   document.addEventListener('DOMContentLoaded', function () { paint(); regionPicker(); });
 })();

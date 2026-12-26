@@ -27,7 +27,7 @@ description: "Tell SSoulSS about your project. Our teams in Kochi and London rep
   </form>
   <aside class="side-notes">
     <div><h2>Kochi, India</h2><p>Engineering and delivery</p></div>
-    <div><h2>London, United Kingdom</h2><p>Client services and partnerships</p></div>
+    <div class="place-london"><h2>London, United Kingdom</h2><p>Client services and partnerships</p></div>
     <div><h2>Hours</h2><p>Monday to Friday, 09:00 to 18:00 local time. If it is urgent, write "Urgent" in your message and we'll look at it first.</p></div>
     <div><h2>Your personal data</h2><p>To see, correct or delete data we hold about you, use the <a href="/delete-request/">data request form</a>.</p></div>
   </aside>

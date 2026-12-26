@@ -3,11 +3,7 @@
     <div class="footer-brand">
       <a class="brand" href="/"><img src="/assets/images/mark.svg" alt="" width="34" height="34">{{ site.title }}</a>
       <p>{{ site.tagline }}</p>
-      <p>Kochi and London</p>
-      <label class="region" hidden>
-        <span>Region for seasonal theme</span>
-        <select id="region"><option value="">Automatic</option></select>
-      </label>
+      <p class="places"><span>Kochi</span><span class="place-london">London</span></p>
     </div>
     <nav aria-label="Products">
       <h2>Products</h2>
@@ -34,5 +30,6 @@
       <a href="/delete-request/">Your data requests</a>
     </nav>
   </div>
+  <p class="footer-season"><span data-hero="native" hidden></span> <span data-hero="wish" hidden></span></p>
   <p class="footer-note">&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
 </footer>

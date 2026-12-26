@@ -18,15 +18,9 @@ description: "Texa is an ERP for apparel manufacturers covering orders, inventor
         <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
-    <div class="hero-image"><div class="product-panel"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="margin-bottom: 20px;">
-          <!-- ID Card icon -->
-          <rect x="2" y="5" width="20" height="14" rx="2" fill="rgba(255,255,255,0.25)" stroke="#FFF"/>
-          <circle cx="8" cy="11" r="2.5" fill="rgba(255,255,255,0.5)" stroke="#FFF"/>
-          <path d="M4 18c0-2.2 1.8-4 4-4s4 1.8 4 4" stroke="#FFF" stroke-linecap="round"/>
-          <path d="M15 9h4" stroke="#FFF" stroke-linecap="round"/>
-          <path d="M15 12h4" stroke="#FFF" stroke-linecap="round"/>
-          <path d="M15 15h2" stroke="#FFF" stroke-linecap="round"/>
-        </svg></div></div>
+    <div class="hero-image">
+      <img src="/assets/products/texa.webp" width="1280" height="780" alt="Texa home page: weave the future of textile manufacturing">
+    </div>
   </div>
 </section>
 
@@ -74,10 +68,10 @@ description: "Texa is an ERP for apparel manufacturers covering orders, inventor
       <div class="feature-box">
         <div class="feature-icon">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="2">
-            <line x1="18" y1="20" x2="18" y2="10" stroke="#3B82F6"/>
-            <line x1="12" y1="20" x2="12" y2="4" stroke="#3B82F6"/>
-            <line x1="6" y1="20" x2="6" y2="14" stroke="#3B82F6"/>
             <rect x="2" y="2" width="20" height="20" rx="2" fill="#DBEAFE" stroke="#3B82F6"/>
+            <line x1="18" y1="18" x2="18" y2="10" stroke="#3B82F6"/>
+            <line x1="12" y1="18" x2="12" y2="6" stroke="#3B82F6"/>
+            <line x1="6" y1="18" x2="6" y2="14" stroke="#3B82F6"/>
           </svg>
         </div>
         <h3>Production Planning</h3>

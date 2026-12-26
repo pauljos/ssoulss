@@ -14,49 +14,11 @@ description: "SoulVault is a secure document exchange platform with delivery tra
       <p>Secure document exchange platform with AI-powered insights, real-time delivery tracking, and enterprise-grade security — all in one powerful solution.</p>
       <div class="hero-buttons">
         <a href="https://soulvault-u246.onrender.com/" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Explore Platform</a>
-        <a href="https://soulvault-u246.onrender.com/admin-dashboard.html" target="_blank" rel="noopener" class="btn-hero btn-hero-outline">Admin Dashboard</a>
+        <a href="/request-demo/" class="btn-hero btn-hero-outline">Request a demo</a>
       </div>
     </div>
     <div class="hero-image">
-      <svg viewBox="0 0 400 300" fill="none" style="width:100%;max-width:400px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,0.3);">
-        <rect width="400" height="300" rx="16" fill="#0f172a"/>
-        <rect x="20" y="20" width="360" height="36" rx="8" fill="#1e293b"/>
-        <circle cx="40" cy="38" r="6" fill="#ef4444"/><circle cx="56" cy="38" r="6" fill="#eab308"/><circle cx="72" cy="38" r="6" fill="#22c55e"/>
-        <text x="100" y="43" fill="#64748b" font-size="11" font-weight="600" font-family="Figtree, sans-serif">SoulVault · Secure Exchange</text>
-        <!-- Vault icon -->
-        <rect x="30" y="70" width="340" height="50" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
-        <rect x="50" y="80" width="80" height="30" rx="6" fill="#0ea5e9" opacity="0.2"/>
-        <text x="56" y="100" fill="#7dd3fc" font-size="10" font-weight="700" font-family="Figtree, sans-serif">🔐 256-bit</text>
-        <line x1="140" y1="95" x2="170" y2="95" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 2"/>
-        <polygon points="172,91 172,99 178,95" fill="#38bdf8"/>
-        <rect x="180" y="80" width="80" height="30" rx="6" fill="#38bdf8" opacity="0.15"/>
-        <text x="186" y="100" fill="#7dd3fc" font-size="10" font-weight="700" font-family="Figtree, sans-serif">📄 Docs</text>
-        <line x1="270" y1="95" x2="300" y2="95" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 2"/>
-        <polygon points="302,91 302,99 308,95" fill="#38bdf8"/>
-        <rect x="310" y="80" width="50" height="30" rx="6" fill="#22c55e" opacity="0.15"/>
-        <text x="316" y="100" fill="#4ade80" font-size="10" font-weight="700" font-family="Figtree, sans-serif">✓</text>
-        <!-- Industry badges -->
-        <rect x="30" y="136" width="100" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="0.5"/>
-        <text x="40" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">🏦 Banking</text>
-        <rect x="140" y="136" width="110" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="0.5"/>
-        <text x="150" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">🏥 Healthcare</text>
-        <rect x="260" y="136" width="110" height="28" rx="6" fill="#1e293b" stroke="#334155" stroke-width="0.5"/>
-        <text x="270" y="155" fill="#94a3b8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">🏛️ Government</text>
-        <!-- Stats row -->
-        <rect x="30" y="180" width="105" height="55" rx="8" fill="#1e293b"/>
-        <text x="42" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Figtree, sans-serif">ACTIVE USERS</text>
-        <text x="42" y="222" fill="#38bdf8" font-size="20" font-weight="900" font-family="Figtree, sans-serif">10K+</text>
-        <rect x="148" y="180" width="105" height="55" rx="8" fill="#1e293b"/>
-        <text x="160" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Figtree, sans-serif">UPTIME</text>
-        <text x="160" y="222" fill="#22c55e" font-size="20" font-weight="900" font-family="Figtree, sans-serif">99.9%</text>
-        <rect x="266" y="180" width="105" height="55" rx="8" fill="#1e293b"/>
-        <text x="278" y="200" fill="#64748b" font-size="9" font-weight="600" font-family="Figtree, sans-serif">COMPLIANCE</text>
-        <text x="278" y="222" fill="#fbbf24" font-size="20" font-weight="900" font-family="Figtree, sans-serif">GDPR ✓</text>
-        <!-- Bottom bar -->
-        <rect x="30" y="250" width="340" height="30" rx="6" fill="#1e293b"/>
-        <rect x="32" y="252" width="120" height="26" rx="4" fill="#0ea5e9" opacity="0.12"/>
-        <text x="42" y="270" fill="#38bdf8" font-size="9" font-weight="600" font-family="Figtree, sans-serif">● All systems secure</text>
-      </svg>
+      <img src="/assets/products/soulvault.webp" width="1280" height="690" alt="SoulVault home page: build data exchange users trust">
     </div>
   </div>
 </section>

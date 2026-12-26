@@ -18,18 +18,9 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
         <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
-    <div class="hero-image"><div class="product-panel"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke-width="1.5" style="margin-bottom: 20px;">
-          <!-- Calendar icon -->
-          <rect x="3" y="4" width="18" height="18" rx="2" fill="rgba(255,255,255,0.25)" stroke="#FFF"/>
-          <line x1="16" y1="2" x2="16" y2="6" stroke="#FFF" stroke-linecap="round"/>
-          <line x1="8" y1="2" x2="8" y2="6" stroke="#FFF" stroke-linecap="round"/>
-          <line x1="3" y1="10" x2="21" y2="10" stroke="#FFF"/>
-          <circle cx="8" cy="15" r="1.2" fill="#FFF"/>
-          <circle cx="12" cy="15" r="1.2" fill="#FFF"/>
-          <circle cx="16" cy="15" r="1.2" fill="#FFF"/>
-          <circle cx="8" cy="19" r="1.2" fill="#FFF"/>
-          <circle cx="12" cy="19" r="1.2" fill="#FFF"/>
-        </svg></div></div>
+    <div class="hero-image">
+      <img src="/assets/products/bookly.webp" width="1280" height="490" alt="Bookly home page: search and book appointments instantly">
+    </div>
   </div>
 </section>
 
@@ -87,10 +78,10 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
       <div class="feature-box">
         <div class="feature-icon">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="2">
-            <line x1="18" y1="20" x2="18" y2="10" stroke="#059669"/>
-            <line x1="12" y1="20" x2="12" y2="4" stroke="#059669"/>
-            <line x1="6" y1="20" x2="6" y2="14" stroke="#059669"/>
             <rect x="2" y="2" width="20" height="20" rx="2" fill="#D1FAE5" stroke="#059669"/>
+            <line x1="18" y1="18" x2="18" y2="10" stroke="#059669"/>
+            <line x1="12" y1="18" x2="12" y2="6" stroke="#059669"/>
+            <line x1="6" y1="18" x2="6" y2="14" stroke="#059669"/>
           </svg>
         </div>
         <h3>Analytics & Reports</h3>

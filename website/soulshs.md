@@ -14,7 +14,7 @@ description: "SoulsHS is a health, safety and environment platform for incident 
       <h1>Health, Safety &amp; Environment platform</h1>
       <p>Digitise compliance tracking, incident reporting, risk assessments, and safety audits — all in one modern HSE management platform.</p>
       <div class="hero-buttons">
-        <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open Dashboard</a>
+        <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open SoulsHS</a>
         <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
@@ -122,7 +122,7 @@ description: "SoulsHS is a health, safety and environment platform for incident 
     <h2>Ready to transform your HSE management?</h2>
     <p>See how SoulsHS can help you build a safer, more compliant workplace.</p>
     <div class="hero-buttons">
-      <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open Dashboard</a>
+      <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open SoulsHS</a>
       <a href="/request-demo/" class="btn-hero btn-hero-outline">Request Demo</a>
     </div>
   </div>

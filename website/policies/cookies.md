@@ -14,9 +14,9 @@ We do not use advertising, analytics or tracking cookies on this website, so the
 
 ## What we do store
 
-If you pick a region in the footer, we save that choice in your browser's local storage under the name `ssoulss-region`, so the site remembers it. It is never sent to us. To remove it, set the region back to "Automatic" or clear this site's data in your browser.
+If you pick a country in the menu, we save that choice in your browser's local storage under the name `ssoulss-region`, so the site remembers it. It is never sent to us. To remove it, set it back to "My country" or clear this site's data in your browser.
 
-If you leave the region on "Automatic", nothing is stored.
+If you leave it on "My country", nothing is stored. Previewing a festival or season is not stored either.
 
 ## Services from other companies
 
