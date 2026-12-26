@@ -27,14 +27,26 @@
   <link rel="icon" sizes="any" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css?v=1798262706">
-  <script src="/assets/js/theme.js?v=1798262706"></script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=1798265097">
+  <script src="/assets/js/theme.js?v=1798265097"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/"><img src="/assets/images/mark.svg" alt="" width="34" height="34">SSoulSS</a>
+    <div class="region" id="region-menu" hidden>
+      <button class="region-toggle" type="button" aria-expanded="false" aria-controls="region-panel">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        <span class="region-name" id="region-name">Country</span>
+      </button>
+      <div class="region-panel" id="region-panel" hidden>
+        <label for="region">View the site as</label>
+        <select id="region"><option value="">My country</option></select>
+        <label for="occasion">Season or festival</label>
+        <select id="occasion"></select>
+      </div>
+    </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <a href="/product-stack/">Products</a>
@@ -56,8 +68,8 @@
       <h1>Transform data into intelligence — <br />powered by AI</h1>
       <p>AI-powered platform that merges multiple source systems into unified Data Vault or Dimensional models. Enterprise-grade, lightning-fast, intelligent.</p>
       <div class="hero-buttons">
-        <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Modelling</a>
-        <a href="https://soulmodel-frontend.onrender.com/dashboard" target="_blank" rel="noopener" class="btn-hero btn-hero-outline">Dashboard</a>
+        <a href="/request-demo/" class="btn-hero btn-hero-white">Request a demo</a>
+        <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
     <div class="hero-image">
@@ -186,8 +198,8 @@
     <h2>Ready to transform your data?</h2>
     <p>Join enterprises using SoulModel to build next-generation data warehouses.</p>
     <div class="hero-buttons">
-      <a href="https://soulmodel-frontend.onrender.com/upload" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Start Modelling</a>
-      <a href="/request-demo/" class="btn-hero btn-hero-outline">Request Demo</a>
+      <a href="/request-demo/" class="btn-hero btn-hero-white">Request a demo</a>
+      <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
     </div>
   </div>
 </section>
@@ -199,11 +211,7 @@
     <div class="footer-brand">
       <a class="brand" href="/"><img src="/assets/images/mark.svg" alt="" width="34" height="34">SSoulSS</a>
       <p>Technology with a Soul</p>
-      <p>Kochi and London</p>
-      <label class="region" hidden>
-        <span>Region for seasonal theme</span>
-        <select id="region"><option value="">Automatic</option></select>
-      </label>
+      <p class="places"><span>Kochi</span><span class="place-london">London</span></p>
     </div>
     <nav aria-label="Products">
       <h2>Products</h2>
@@ -230,9 +238,11 @@
       <a href="/delete-request/">Your data requests</a>
     </nav>
   </div>
+  <p class="footer-season"><span data-hero="native" hidden></span> <span data-hero="wish" hidden></span></p>
   <p class="footer-note">&copy; 2026 SSoulSS. All rights reserved.</p>
 </footer>
 
-  <script src="/assets/js/site.js?v=1798262706" defer></script>
+  <script src="/assets/js/scene.js?v=1798265097" defer></script>
+  <script src="/assets/js/site.js?v=1798265097" defer></script>
 </body>
 </html>

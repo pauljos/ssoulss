@@ -27,14 +27,26 @@
   <link rel="icon" sizes="any" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css?v=1798262706">
-  <script src="/assets/js/theme.js?v=1798262706"></script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=1798265097">
+  <script src="/assets/js/theme.js?v=1798265097"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/"><img src="/assets/images/mark.svg" alt="" width="34" height="34">SSoulSS</a>
+    <div class="region" id="region-menu" hidden>
+      <button class="region-toggle" type="button" aria-expanded="false" aria-controls="region-panel">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        <span class="region-name" id="region-name">Country</span>
+      </button>
+      <div class="region-panel" id="region-panel" hidden>
+        <label for="region">View the site as</label>
+        <select id="region"><option value="">My country</option></select>
+        <label for="occasion">Season or festival</label>
+        <select id="occasion"></select>
+      </div>
+    </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <a href="/product-stack/">Products</a>
@@ -52,6 +64,7 @@
 <section class="home-hero">
   <div class="rosette" data-rosette></div>
   <div class="home-hero-inner">
+    <p class="hero-native" data-hero="native" hidden></p>
     <p class="hero-label" data-hero="label" hidden></p>
     <h1><span data-hero="title">Enterprise software,</span> <span data-hero="accent">built with soul.</span></h1>
     <p data-hero="text">We design and build AI-powered products for healthcare, apparel, safety, scheduling and data, and help teams ship their own.</p>
@@ -400,11 +413,7 @@
     <div class="footer-brand">
       <a class="brand" href="/"><img src="/assets/images/mark.svg" alt="" width="34" height="34">SSoulSS</a>
       <p>Technology with a Soul</p>
-      <p>Kochi and London</p>
-      <label class="region" hidden>
-        <span>Region for seasonal theme</span>
-        <select id="region"><option value="">Automatic</option></select>
-      </label>
+      <p class="places"><span>Kochi</span><span class="place-london">London</span></p>
     </div>
     <nav aria-label="Products">
       <h2>Products</h2>
@@ -431,9 +440,11 @@
       <a href="/delete-request/">Your data requests</a>
     </nav>
   </div>
+  <p class="footer-season"><span data-hero="native" hidden></span> <span data-hero="wish" hidden></span></p>
   <p class="footer-note">&copy; 2026 SSoulSS. All rights reserved.</p>
 </footer>
 
-  <script src="/assets/js/site.js?v=1798262706" defer></script>
+  <script src="/assets/js/scene.js?v=1798265097" defer></script>
+  <script src="/assets/js/site.js?v=1798265097" defer></script>
 </body>
 </html>
