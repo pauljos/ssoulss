@@ -166,7 +166,7 @@
     newyear: ['fireworks', 0, ['#ffd166', '#ff7fae', '#7fe0ff', '#fff', '#b6ff8a']], national: ['fireworks', 0, null], diwali: ['fireworks', 0, ['#ffb636', '#ff7f56', '#ffe9a8', '#ff6fb1']], bonfire: ['fireworks', 0, ['#ff9f45', '#7fe0ff', '#ffe082', '#ff6b74']], eid: ['fireworks', 0, ['#f7cf62', '#a9ecd0', '#fff']], lunar: ['fireworks', 0, ['#ffd166', '#ff8f6b', '#fff']],
     autumn: ['fall', 34, ['#ffab4a', '#e2583e', '#f6c65b']], thanksgiving: ['fall', 34, ['#ffbe55', '#d9532c', '#f7e3b0']], spring: ['fall', 40, ['#ffb3cf', '#ffd9e8', '#fff']], onam: ['fall', 34, ['#ffc93c', '#ff8a1f', '#fff4cf']], vishu: ['fall', 36, ['#ffd43b', '#ffe98a']], remembrance: ['fall', 9, ['#c4262e']], earth: ['fall', 20, ['#a8e06c', '#7fcf5f']], kerala: ['rise', 26, ['#ffe08a']],
     valentine: ['hearts', 26, ['#ff6f8f', '#ffb3c6', '#ffe3ea']], holi: ['rise', 60, ['#ffd43b', '#ff4fa0', '#3ddbd9', '#7ee05a']], football: ['confetti', 60, ['#d8ff5a', '#fff', '#8ee6a8']], 'st-patrick': ['fall', 24, ['#b9ea5a', '#8fe07a']],
-    summer: ['rise', 18, ['#fff']], dunes: ['rise', 30, ['#ffdca8']], ramadan: ['rise', 26, ['#ffe6a3']], halloween: ['rise', 26, ['#b48cff', '#ff9a42']], 'default': ['rise', 24, ['#ecb94b', '#8cc7b1']]
+    summer: ['rise', 18, ['#fff']], dunes: ['rise', 30, ['#ffdca8']], ramadan: ['rise', 26, ['#ffe6a3']], halloween: ['rise', 26, ['#b48cff', '#ff9a42']], 'default': ['rise', 24, ['#ffc21a', '#43d493']]
   };
   function weather(host) {
     var cv = document.createElement('canvas'); cv.className = 'weather'; cv.setAttribute('aria-hidden', 'true'); host.appendChild(cv);
@@ -232,8 +232,18 @@
     scenes.forEach(function (x) { x[0].classList.toggle('has-scene', !!make); x[1].innerHTML = art; });
     trims.forEach(function (x) { x[0].classList.toggle('has-trim', !!string); x[1].innerHTML = string; });
   }
-  draw();
+  // The same scene as one still picture behind every product card
+  var still_url;
+  function picture() {
+    var make = SCENE[T.theme], root = document.documentElement;
+    if (still_url) { URL.revokeObjectURL(still_url); still_url = ''; }
+    root.style.removeProperty('--scene');
+    if (!make || !document.querySelector('.screen')) return;
+    still_url = URL.createObjectURL(new Blob(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="640 240 800 480"><style>.sc-fly,.sc-flash,.sc-year{display:none}</style>' + make() + '</svg>'], { type: 'image/svg+xml' }));
+    root.style.setProperty('--scene', 'url(' + still_url + ')');
+  }
+  draw(); picture();
   if (watch) scenes.concat(trims).forEach(function (x) { watch.observe(x[0]); }); // nothing moves off screen
   document.querySelectorAll('.home-hero,.page-hero,.product-hero').forEach(function (h) { canvases.push(weather(h)); });
-  document.addEventListener('themechange', function () { draw(); canvases.forEach(function (f) { f(); }); });
+  document.addEventListener('themechange', function () { draw(); picture(); canvases.forEach(function (f) { f(); }); });
 })();
