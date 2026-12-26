@@ -19,7 +19,7 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
       </div>
     </div>
     <div class="hero-image">
-      <img src="/assets/products/bookly.webp" width="1280" height="490" alt="Bookly home page: search and book appointments instantly">
+      {% include product-screen.html name="bookly" alt="Bookly home page: search and book appointments instantly" %}
     </div>
   </div>
 </section>

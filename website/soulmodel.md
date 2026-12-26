@@ -18,7 +18,7 @@ description: "SoulModel merges source systems into Data Vault or dimensional mod
       </div>
     </div>
     <div class="hero-image">
-      {% include product-screen.html name="soulmodel" %}
+      {% include product-screen.html name="soulmodel" alt="" %}
     </div>
   </div>
 </section>

@@ -19,7 +19,7 @@ description: "Texa is an ERP for apparel manufacturers covering orders, inventor
       </div>
     </div>
     <div class="hero-image">
-      <img src="/assets/products/texa.webp" width="1280" height="780" alt="Texa home page: weave the future of textile manufacturing">
+      {% include product-screen.html name="texa" alt="Texa home page: weave the future of textile manufacturing" %}
     </div>
   </div>
 </section>

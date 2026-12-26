@@ -20,7 +20,7 @@ description: "DocAround lets patients book doctors and hospitals in minutes with
       </div>
     </div>
     <div class="hero-image">
-      <img src="/assets/docaround/home.webp" width="1400" height="604" alt="DocAround home page: book a doctor in minutes, no account needed" />
+      {% include product-screen.html name="docaround" alt="DocAround home page: book a doctor in minutes, no account needed" %}
     </div>
   </div>
 </section>

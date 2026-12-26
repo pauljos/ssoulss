@@ -117,7 +117,7 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
       <div class="ps-actions">
         <a href="/soulshs/" class="ps-btn ps-btn-primary">Learn More</a>
-        <a href="https://soulshs-web.onrender.com/dashboard" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
+        <a href="https://soulshs-web.onrender.com/" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
       </div>
     </div>
     <div class="ps-visual"><div class="screen">{% include product-screen.html name="soulshs" %}</div></div>

@@ -18,7 +18,7 @@ description: "SoulVault is a secure document exchange platform with delivery tra
       </div>
     </div>
     <div class="hero-image">
-      <img src="/assets/products/soulvault.webp" width="1280" height="690" alt="SoulVault home page: build data exchange users trust">
+      {% include product-screen.html name="soulvault" alt="SoulVault home page: build data exchange users trust" %}
     </div>
   </div>
 </section>
