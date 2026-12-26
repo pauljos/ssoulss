@@ -54,8 +54,8 @@ a{color:var(--d);text-underline-offset:3px}
 .btn-secondary-modern:hover,.ps-btn-secondary:hover{border-color:var(--ink)}
 .btn-hero-white{background:var(--a);color:#15131c}
 .btn-hero-white:hover{filter:brightness(1.08)}
-.btn-hero-outline{color:#fff;border-color:rgba(255,255,255,.55)}
-.btn-hero-outline:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.btn-hero-outline{color:#fff;border-color:rgba(255,255,255,.55);background:var(--bg)}
+.btn-hero-outline:hover{border-color:#fff;filter:brightness(1.25)}
 .btn:disabled{opacity:.6;cursor:wait}
 .hero-buttons,.actions,.ps-actions{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -132,9 +132,8 @@ a{color:var(--d);text-underline-offset:3px}
 .showcase-card{color:inherit;text-decoration:none;display:block}
 /* A product's screen standing in this season's scene (--scene comes from scene.js) */
 .showcase-visual,.ps-visual{position:relative;overflow:hidden;aspect-ratio:5/3;border-radius:var(--r);background:var(--scene,none) right bottom/cover no-repeat,linear-gradient(180deg,var(--bg) 10%,var(--bg2) 88%)}
-.screen{position:absolute;left:7%;top:12%;width:70%;height:66%;border-radius:10px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.4);transition:transform .25s}
-.screen img,.screen svg{width:100%;height:100%;object-fit:cover;object-position:top}
-.screen img[src*=docaround]{object-position:left top}
+.screen{position:absolute;left:5%;top:8%;width:80%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.4);transition:transform .25s}
+.screen img,.screen svg{width:100%;height:100%}
 a:hover>*>.screen{transform:translateY(-5px)}
 .showcase-title{font-size:25px;margin:20px 0 2px}
 .showcase-tag{font-weight:600;color:var(--d);display:block;margin-bottom:8px}
