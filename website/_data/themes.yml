@@ -165,7 +165,7 @@ greetings:
 # native    greeting in the festival's own language: [words, language code]
 # title     [plain part, highlighted part]
 themes:
-  default:      { bg: "#10372e", bg2: "#23614f", a: "#ecb94b", b: "#8cc7b1", c: "#fbf6ea", d: "#17483b", label: "", title: ["Enterprise software,", "built with soul."], text: "We design and build AI-powered products for healthcare, apparel, safety, scheduling and data, and help teams ship their own.", cta: "Start your project" }
+  default:      { bg: "#0a2560", bg2: "#1556d4", a: "#ffc21a", b: "#43d493", c: "#ffffff", d: "#1556d4", label: "", title: ["Enterprise software,", "built with soul."], text: "We design and build AI-powered products for healthcare, apparel, safety, scheduling and data, and help teams ship their own.", cta: "Start your project" }
   winter:       { bg: "#1b3a63", bg2: "#3d74a3", a: "#bdeaff", b: "#eaf6ff", c: "#6fa8d6", d: "#1d5a8a", label: "Winter", title: ["Steady systems", "for any climate."], text: "When the weather turns, your business keeps moving, on enterprise software built to run smoothly all year round.", cta: "Start your project" }
   spring:       { bg: "#5a2a78", bg2: "#a03f86", a: "#ffc0d8", b: "#ffe08a", c: "#b7e3a1", d: "#a12d6b", label: "Spring", title: ["Fresh ideas,", "ready to grow."], text: "A good season to start something new. We take products from first sketch to production, and stay to help them grow.", cta: "Plant an idea" }
   summer:       { bg: "#0a4c86", bg2: "#0f78b8", a: "#ffd23f", b: "#ff8a5c", c: "#9be7ff", d: "#0b62a3", label: "Summer", title: ["Bright ideas", "for long days."], text: "From healthcare to apparel ERP, software that keeps your business cool when everything else heats up.", cta: "Start your project" }

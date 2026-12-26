@@ -11,6 +11,21 @@
   var root = document.documentElement;
   var query = new URLSearchParams(location.search);
 
+  // What is being previewed: `occasion` from the menu, or country/date/theme from
+  // the address bar. Kept for this tab only, so it follows the visitor from page
+  // to page and is gone when the tab closes.
+  var VIEW = 'ssoulss-view', view = {};
+  function keep(v) {
+    view = v;
+    try { Object.keys(v).length ? sessionStorage.setItem(VIEW, JSON.stringify(v)) : sessionStorage.removeItem(VIEW); } catch (e) {}
+  }
+  try { view = JSON.parse(sessionStorage.getItem(VIEW)) || {}; } catch (e) {}
+  var asked = {};
+  ['country', 'date', 'theme'].forEach(function (k) { if (query.get(k)) asked[k] = query.get(k); });
+  if (Object.keys(asked).length) keep(asked);
+  // A choice in the menu replaces whatever the address asked for
+  function choice(v) { keep(v); if (location.search) history.replaceState(null, '', location.pathname + location.hash); }
+
   // ── Country ──────────────────────────────────────────────────────────────
   function saved() { try { return localStorage.getItem(STORE) || ''; } catch (e) { return ''; } }
   function fromTimeZone() {
@@ -25,13 +40,13 @@
   }
   function valid(c) { c = (c || '').toUpperCase(); return ZONES[c] ? c : ''; }
   function findCountry() {
-    return valid(query.get('country')) || valid(saved()) || fromTimeZone() || fromLanguage();
+    return valid(view.country) || valid(saved()) || fromTimeZone() || fromLanguage();
   }
 
   // ── Dates (always the visitor's local calendar day) ───────────────────────
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function today() {
-    var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(query.get('date') || '');
+    var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(view.date || '');
     var d = p ? new Date(+p[1], p[2] - 1, +p[3]) : new Date();
     return new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12);
   }
@@ -74,7 +89,7 @@
     return DATA.climates[climate][d.getMonth()];
   }
   function pick(c, d) {
-    var forced = query.get('theme') || DATA.force;
+    var forced = view.theme || DATA.force;
     if (forced && DATA.themes[forced]) return { theme: forced };
     for (var i = 0; i < DATA.events.length; i++) {
       var ev = DATA.events[i];
@@ -148,10 +163,12 @@
   }
 
   // ── Apply ────────────────────────────────────────────────────────────────
-  var country, chosen, theme, preview = null;
+  var country, chosen, theme;
   function choose() {
     country = findCountry();
-    chosen = preview || pick(country, today());
+    chosen = null;
+    if (view.occasion) occasions(country).forEach(function (l) { l.forEach(function (x) { if (x[0] === view.occasion) chosen = x[1]; }); });
+    chosen = chosen || pick(country, today());
     theme = DATA.themes[chosen.theme];
     root.setAttribute('data-theme', chosen.theme);
     root.setAttribute('data-country', country);
@@ -202,7 +219,7 @@
     var sel = document.getElementById('region'), occ = document.getElementById('occasion');
     if (!sel) return;
     var menu = document.getElementById('region-menu'), panel = document.getElementById('region-panel'), button = menu.querySelector('button');
-    var names = null, options = [];
+    var names = null;
     try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch (e) {}
     function name(c) { return names ? names.of(c) : c; }
     function group(label, items) {
@@ -216,11 +233,13 @@
       label.textContent = country ? name(country) : 'Country';
       label.setAttribute('data-code', country); // phones show the short code
       button.setAttribute('aria-label', 'Country: ' + (country ? name(country) : 'not known') + '. Change country or theme');
-      var o = occasions(country); options = o[0].concat(o[1]);
+      var o = occasions(country); 
       occ.textContent = '';
       occ.add(new Option('Today', ''));
-      occ.add(group('Festivals and events', o[0].map(function (x, i) { return [x[0], i]; })));
-      occ.add(group('Seasons', o[1].map(function (x, i) { return [x[0], i + o[0].length]; })));
+      occ.add(group('Festivals and events', o[0].map(function (x) { return [x[0], x[0]]; })));
+      occ.add(group('Seasons', o[1].map(function (x) { return [x[0], x[0]]; })));
+      occ.value = view.occasion || '';
+      if (occ.selectedIndex < 0) occ.value = '';
     }
     function show() { choose(); paint(); document.dispatchEvent(new Event('themechange')); }
     var auto = fromTimeZone() || fromLanguage();
@@ -228,7 +247,7 @@
     sel.add(group('Popular', ['IN', 'AE', 'GB'].map(function (c) { return [name(c), c]; })));
     sel.add(group('All countries', Object.keys(ZONES).map(function (c) { return [name(c), c]; })
       .sort(function (x, y) { return x[0].localeCompare(y[0]); })));
-    sel.value = valid(query.get('country')) || valid(saved());
+    sel.value = valid(view.country) || valid(saved());
     refresh();
     menu.hidden = false;
     button.addEventListener('click', function () { open(panel.hidden); });
@@ -236,13 +255,14 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { open(false); button.focus(); } });
     sel.addEventListener('change', function () {
       try { sel.value ? localStorage.setItem(STORE, sel.value) : localStorage.removeItem(STORE); } catch (e) {}
-      query.delete('country'); query.delete('theme');
-      preview = null;
+      choice({});
       show(); refresh();
     });
-    occ.addEventListener('change', function () { // a preview only, never saved
-      query.delete('theme');
-      preview = occ.value === '' ? null : options[+occ.value][1];
+    occ.addEventListener('change', function () {
+      var v = {};
+      if (view.country) v.country = view.country;
+      if (occ.value) v.occasion = occ.value;
+      choice(v);
       show();
     });
   }

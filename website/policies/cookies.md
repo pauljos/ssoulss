@@ -16,7 +16,7 @@ We do not use advertising, analytics or tracking cookies on this website, so the
 
 If you pick a country in the menu, we save that choice in your browser's local storage under the name `ssoulss-region`, so the site remembers it. It is never sent to us. To remove it, set it back to "My country" or clear this site's data in your browser.
 
-If you leave it on "My country", nothing is stored. Previewing a festival or season is not stored either.
+If you leave it on "My country", nothing is stored. If you preview a festival or season, that choice is kept in session storage under the name `ssoulss-view` so it follows you from page to page, and your browser deletes it when you close the tab.
 
 ## Services from other companies
 

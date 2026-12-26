@@ -19,34 +19,7 @@ description: "SoulsHS is a health, safety and environment platform for incident 
       </div>
     </div>
     <div class="hero-image">
-      <svg viewBox="0 0 400 300" fill="none" style="width:100%;max-width:400px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,0.3);">
-        <rect width="400" height="300" rx="16" fill="#0f172a"/>
-        <!-- Dashboard mockup -->
-        <rect x="20" y="20" width="360" height="40" rx="8" fill="#1e293b"/>
-        <circle cx="40" cy="40" r="6" fill="#ef4444"/>
-        <circle cx="56" cy="40" r="6" fill="#eab308"/>
-        <circle cx="72" cy="40" r="6" fill="#22c55e"/>
-        <text x="100" y="45" fill="#64748b" font-size="12" font-weight="600" font-family="Figtree, sans-serif">SoulsHS · HSE Dashboard</text>
-        <!-- Stat cards -->
-        <rect x="20" y="76" width="110" height="60" rx="8" fill="#1e293b"/>
-        <text x="32" y="96" fill="#64748b" font-size="10" font-weight="600" font-family="Figtree, sans-serif">INCIDENTS</text>
-        <text x="32" y="120" fill="#22c55e" font-size="22" font-weight="900" font-family="Figtree, sans-serif">0</text>
-        <rect x="145" y="76" width="110" height="60" rx="8" fill="#1e293b"/>
-        <text x="157" y="96" fill="#64748b" font-size="10" font-weight="600" font-family="Figtree, sans-serif">RISK SCORE</text>
-        <text x="157" y="120" fill="#eab308" font-size="22" font-weight="900" font-family="Figtree, sans-serif">84</text>
-        <rect x="270" y="76" width="110" height="60" rx="8" fill="#1e293b"/>
-        <text x="282" y="96" fill="#64748b" font-size="10" font-weight="600" font-family="Figtree, sans-serif">COMPLIANCE</text>
-        <text x="282" y="120" fill="#60a5fa" font-size="22" font-weight="900" font-family="Figtree, sans-serif">96%</text>
-        <!-- Checklist -->
-        <rect x="20" y="150" width="360" height="130" rx="8" fill="#1e293b"/>
-        <text x="32" y="172" fill="#94a3b8" font-size="11" font-weight="700" font-family="Figtree, sans-serif">Recent Safety Audits</text>
-        <rect x="32" y="184" width="16" height="16" rx="4" fill="#22c55e" opacity="0.3"/>
-        <text x="54" y="196" fill="#cbd5e1" font-size="12" font-family="Figtree, sans-serif">Fire safety inspection — Passed</text>
-        <rect x="32" y="210" width="16" height="16" rx="4" fill="#22c55e" opacity="0.3"/>
-        <text x="54" y="222" fill="#cbd5e1" font-size="12" font-family="Figtree, sans-serif">Equipment maintenance — Passed</text>
-        <rect x="32" y="236" width="16" height="16" rx="4" fill="#eab308" opacity="0.3"/>
-        <text x="54" y="248" fill="#cbd5e1" font-size="12" font-family="Figtree, sans-serif">Waste disposal audit — In progress</text>
-      </svg>
+      {% include product-screen.html name="soulshs" %}
     </div>
   </div>
 </section>

@@ -18,49 +18,7 @@ description: "SoulModel merges source systems into Data Vault or dimensional mod
       </div>
     </div>
     <div class="hero-image">
-      <svg viewBox="0 0 400 300" fill="none" style="width:100%;max-width:400px;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,0.3);">
-        <rect width="400" height="300" rx="16" fill="#0f172a"/>
-        <rect x="20" y="20" width="360" height="36" rx="8" fill="#1e293b"/>
-        <circle cx="40" cy="38" r="6" fill="#ef4444"/>
-        <circle cx="56" cy="38" r="6" fill="#eab308"/>
-        <circle cx="72" cy="38" r="6" fill="#22c55e"/>
-        <text x="100" y="43" fill="#64748b" font-size="11" font-weight="600" font-family="Figtree, sans-serif">SoulModel · Data Modeler</text>
-        <!-- Source box -->
-        <rect x="20" y="70" width="160" height="44" rx="8" fill="#1e293b" stroke="#6366f1" stroke-width="1"/>
-        <text x="30" y="88" fill="#a5b4fc" font-size="10" font-weight="700" font-family="Figtree, sans-serif">SOURCE SYSTEMS</text>
-        <text x="30" y="104" fill="#94a3b8" font-size="9" font-family="Figtree, sans-serif">PostgreSQL · SAP · Salesforce</text>
-        <!-- Arrow -->
-        <path d="M188 92h24" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 2"/>
-        <polygon points="214,88 214,96 222,92" fill="#6366f1"/>
-        <!-- AI box -->
-        <rect x="220" y="70" width="160" height="44" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-width="1"/>
-        <text x="230" y="88" fill="#c4b5fd" font-size="10" font-weight="700" font-family="Figtree, sans-serif">AI ENGINE</text>
-        <text x="230" y="104" fill="#94a3b8" font-size="9" font-family="Figtree, sans-serif">GPT-4 · Claude · Custom</text>
-        <!-- Arrow 2 -->
-        <path d="M188 148h24" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 2"/>
-        <polygon points="214,144 214,152 222,148" fill="#6366f1"/>
-        <!-- Output box -->
-        <rect x="20" y="126" width="360" height="44" rx="8" fill="#1e293b" stroke="#22c55e" stroke-width="1"/>
-        <text x="30" y="144" fill="#6ee7b7" font-size="10" font-weight="700" font-family="Figtree, sans-serif">GENERATED MODEL</text>
-        <text x="30" y="160" fill="#94a3b8" font-size="9" font-family="Figtree, sans-serif">Data Vault · Dimensional · DDL · ERD</text>
-        <!-- Model diagram -->
-        <rect x="20" y="184" width="106" height="50" rx="6" fill="#312e81" opacity="0.6"/>
-        <text x="34" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Figtree, sans-serif">Hub_Customer</text>
-        <text x="34" y="216" fill="#64748b" font-size="7" font-family="Figtree, sans-serif">PK: customer_id</text>
-        <rect x="140" y="184" width="106" height="50" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.5"/>
-        <text x="154" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Figtree, sans-serif">Sat_Customer</text>
-        <text x="154" y="216" fill="#64748b" font-size="7" font-family="Figtree, sans-serif">FK: customer_id</text>
-        <rect x="260" y="184" width="120" height="50" rx="6" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.5"/>
-        <text x="274" y="202" fill="#a5b4fc" font-size="8" font-weight="700" font-family="Figtree, sans-serif">Link_Order</text>
-        <text x="274" y="216" fill="#64748b" font-size="7" font-family="Figtree, sans-serif">FK: customer_id</text>
-        <!-- Lines between boxes -->
-        <line x1="126" y1="209" x2="140" y2="209" stroke="#6366f1" stroke-width="0.5"/>
-        <line x1="246" y1="209" x2="260" y2="209" stroke="#6366f1" stroke-width="0.5"/>
-        <!-- Status bar -->
-        <rect x="20" y="248" width="360" height="30" rx="8" fill="#1e293b"/>
-        <rect x="22" y="250" width="120" height="26" rx="6" fill="#22c55e" opacity="0.15"/>
-        <text x="32" y="267" fill="#22c55e" font-size="9" font-weight="600" font-family="Figtree, sans-serif">● Model ready</text>
-      </svg>
+      {% include product-screen.html name="soulmodel" %}
     </div>
   </div>
 </section>
