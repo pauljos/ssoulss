@@ -1,8 +1,9 @@
 [
   {"title":"Home","url":"/","excerpt":"Enterprise software products and AI engineering consulting."},
   {"title":"DocAround","url":"/docaround/","excerpt":"Healthcare workflow platform with appointment booking, e-prescriptions, and patient management."},
+  {"title":"Civic","url":"/civic/","excerpt":"Residents report local problems to their council and follow them until they are fixed."},
+  {"title":"BQQK","url":"/bqqk/","excerpt":"Online booking, live queue and events for salons, clinics, fitness, classes and more. Formerly Bookly."},
   {"title":"Texa","url":"/texa/","excerpt":"Apparel manufacturing ERP — order management, inventory, production planning, and quality control."},
-  {"title":"Bookly","url":"/bookly/","excerpt":"Universal scheduling platform for clinics, salons, gyms, and consultants."},
   {"title":"SoulsHS","url":"/soulshs/","excerpt":"Health, Safety & Environment platform — compliance tracking, incident reporting, risk assessments."},
   {"title":"Products","url":"/product-stack/","excerpt":"Explore all SSoulSS products and solutions."},
   {"title":"Consulting","url":"/consulting/","excerpt":"Data, AI & cloud engineering consulting services."},

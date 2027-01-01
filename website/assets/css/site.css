@@ -138,7 +138,7 @@ a:hover>*>.screen{transform:translateY(-5px)}
 .showcase-title{font-size:25px;margin:20px 0 2px}
 .showcase-tag{font-weight:600;color:var(--d);display:block;margin-bottom:8px}
 .showcase-card:hover .showcase-title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
-.showcase-card.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 2fr;gap:0 32px;align-items:center}
+.showcase-card.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;align-content:start}
 .showcase-card.wide .showcase-visual{grid-row:span 2}
 .booking{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,44px);margin-top:40px}
 .booking p{margin:0 0 20px;max-width:36em}
@@ -275,6 +275,7 @@ th{color:var(--ink);font-weight:600}
   .ps-row.reverse .ps-content{order:0}
   .policy-nav{position:static}
   .showcase-grid{grid-template-columns:1fr 1fr}
+  .showcase-card.wide{grid-column:auto;display:block}
   .footer-inner{grid-template-columns:1fr 1fr}
   .home-hero-inner{justify-content:flex-start;padding-bottom:min(97vw,450px);min-height:0}
   .home-hero .rosette{width:min(120vw,760px);top:auto;bottom:0;left:50%;transform:translate(-50%,52%)}
@@ -296,8 +297,7 @@ th{color:var(--ink);font-weight:600}
   .tiles{grid-template-columns:1fr 1fr;gap:30px 20px}
   .gallery-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:calc(var(--gutter)*-1);padding:0 var(--gutter) 12px;scroll-padding:var(--gutter)}
   .gallery-item{flex:0 0 78%;scroll-snap-align:start}
-  .showcase-grid,.form-row,.showcase-card.wide{grid-template-columns:minmax(0,1fr)}
-  .showcase-card.wide .showcase-visual{grid-row:auto}
+  .showcase-grid,.form-row{grid-template-columns:minmax(0,1fr)}
   .footer-inner{grid-template-columns:1fr 1fr}
   .footer-brand{grid-column:1/-1}
   .footer-season{font-size:21px;overflow-wrap:anywhere}

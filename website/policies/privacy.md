@@ -3,12 +3,12 @@ layout: policy
 title: Privacy policy
 permalink: /policies/privacy/
 redirect_from: /privacy/
-description: "How SSoulSS collects, uses and protects personal data on this website and in DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS."
+description: "How SSoulSS collects, uses and protects personal data on this website and in DocAround, Civic, BQQK, Texa, SoulModel, SoulVault and SoulsHS."
 intro: "How we handle personal data on this website and in all of our products."
 updated: "26 December 2026"
 ---
 
-This policy covers SSoulSS ("we", "us"), this website, our consulting services and our products: DocAround (formerly Souldoc), Bookly, Texa, SoulModel, SoulVault and SoulsHS. The DocAround app also has its own [app privacy policy](/privacy.html).
+This policy covers SSoulSS ("we", "us"), this website, our consulting services and our products: DocAround (formerly Souldoc), Civic, BQQK (formerly Bookly), Texa, SoulModel, SoulVault and SoulsHS. The DocAround app also has its own [app privacy policy](/privacy.html).
 
 ## In short
 
@@ -26,7 +26,7 @@ When a clinic, factory or other business uses one of our products, that business
 ## What we collect on this website
 
 - **Forms.** Your name, email, company and message when you contact us, request a demo or send a data request.
-- **Booking.** If you open the booking calendar on our home page, it loads from our Bookly service, which receives your IP address and the details you enter to book.
+- **Booking.** If you open the booking calendar on our home page, it loads from our BQQK service, which receives your IP address and the details you enter to book.
 - **Technical data.** Our hosting provider receives your IP address and browser details when you visit, to deliver and protect the site.
 - **Region.** We choose the site's seasonal theme from your device's date and time zone. This happens in your browser and is not sent to us.
 
@@ -37,7 +37,8 @@ When a clinic, factory or other business uses one of our products, that business
 <thead><tr><th>Product</th><th>Used by</th><th>Personal data it may hold</th></tr></thead>
 <tbody>
 <tr><td>DocAround</td><td>Patients, doctors, clinics and hospitals</td><td>Name, mobile number, date of birth, appointments, payment history, prescriptions and health records entered by providers</td></tr>
-<tr><td>Bookly</td><td>Businesses that take bookings, and their customers</td><td>Name, contact details, bookings, reminders, payment status and staff schedules</td></tr>
+<tr><td>Civic</td><td>Residents, council staff, ward members and field workers</td><td>Phone number or email address, name, reports with their photos and place, a notification address for the phone, and a security log</td></tr>
+<tr><td>BQQK</td><td>Businesses that take bookings, and their customers</td><td>Name, contact details, bookings, reminders, payment status and staff schedules</td></tr>
 <tr><td>Texa</td><td>Apparel manufacturers</td><td>Staff accounts, and buyer and supplier contacts attached to orders, purchases and inspections</td></tr>
 <tr><td>SoulModel</td><td>Data teams</td><td>Account details, and the schemas and documents users upload</td></tr>
 <tr><td>SoulVault</td><td>Organisations exchanging documents</td><td>Account details, access and delivery logs, and any personal data inside shared documents</td></tr>

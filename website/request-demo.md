@@ -2,7 +2,7 @@
 layout: page-modern
 title: Request a demo
 permalink: /request-demo/
-description: "Request a walkthrough of DocAround, Bookly, Texa, SoulModel, SoulVault or SoulsHS, tailored to your team."
+description: "Request a walkthrough of DocAround, Civic, BQQK, Texa, SoulModel, SoulVault or SoulsHS, tailored to your team."
 ---
 
 <section class="page-hero">
@@ -26,11 +26,12 @@ description: "Request a walkthrough of DocAround, Bookly, Texa, SoulModel, SoulV
         <select id="product" name="product">
           <option value="not-sure">Not sure yet</option>
           <option value="docaround">DocAround: doctor and hospital appointments</option>
-          <option value="bookly">Bookly: scheduling</option>
+          <option value="civic">Civic: local problem reports for councils</option>
+          <option value="bqqk">BQQK: scheduling</option>
           <option value="texa">Texa: apparel ERP</option>
-          <option value="soulmodel">SoulModel: data modelling</option>
           <option value="soulvault">SoulVault: data exchange</option>
           <option value="soulshs">SoulsHS: health and safety</option>
+          <option value="soulmodel">SoulModel: data modelling</option>
         </select>
       </div>
     </div>
