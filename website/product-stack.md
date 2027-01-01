@@ -2,14 +2,14 @@
 layout: page-modern
 title: Products
 permalink: /product-stack/
-description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: software for healthcare, scheduling, apparel, data and safety."
+description: "DocAround, Civic, BQQK, Texa, SoulModel, SoulVault and SoulsHS: software for healthcare, local government, scheduling, apparel, data and safety."
 ---
 
 <section class="page-hero">
   <div class="rosette" data-rosette></div>
   <div class="page-hero-content">
-    <h1>Six products, one way of building</h1>
-    <p>Our ecosystem of platforms provides industry-specific solutions for healthcare, safety, scheduling, and enterprise resource management.</p>
+    <h1>Seven products, one way of building</h1>
+    <p>Our ecosystem of platforms provides industry-specific solutions for healthcare, local government, safety, scheduling, and enterprise resource management.</p>
   </div>
 </section>
 
@@ -35,23 +35,41 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
 
   <div class="ps-row reverse">
     <div class="ps-content">
-      <span class="ps-badge">Global SaaS</span>
-      <h2 class="ps-title">Bookly</h2>
-      <p class="ps-desc">A cross-industry scheduling platform that simplifies complex booking workflows for consultants, studios, and small businesses globally.</p>
+      <span class="ps-badge">Local government</span>
+      <h2 class="ps-title">Civic</h2>
+      <p class="ps-desc">Residents report a local problem with a photo and its place. The office gives it to a worker, the ward member sees it too, and the resident can follow it until it is fixed.</p>
       <div class="ps-tags">
-        <span class="ps-tag">Low Latency</span>
-        <span class="ps-tag">Mobile First</span>
-        <span class="ps-tag">Universal</span>
+        <span class="ps-tag">Councils</span>
+        <span class="ps-tag">Ward maps</span>
+        <span class="ps-tag">4 languages</span>
       </div>
       <div class="ps-actions">
-        <a href="/bookly/" class="ps-btn ps-btn-primary">Explore Bookly</a>
-        <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
+        <a href="/civic/" class="ps-btn ps-btn-primary">Explore Civic</a>
+        <a href="https://civic-portal-x1pp.onrender.com/" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
       </div>
     </div>
-    <div class="ps-visual"><div class="screen">{% include product-screen.html name="bookly" %}</div></div>
+    <div class="ps-visual"><div class="screen">{% include product-screen.html name="civic" %}</div></div>
   </div>
 
   <div class="ps-row">
+    <div class="ps-content">
+      <span class="ps-badge">Global SaaS</span>
+      <h2 class="ps-title">BQQK</h2>
+      <p class="ps-desc">Online booking for salons, clinics, fitness, classes and more. Customers see the times that are really free and pick one, without an account.</p>
+      <div class="ps-tags">
+        <span class="ps-tag">Online Booking</span>
+        <span class="ps-tag">Live Queue</span>
+        <span class="ps-tag">Events</span>
+      </div>
+      <div class="ps-actions">
+        <a href="/bqqk/" class="ps-btn ps-btn-primary">Explore BQQK</a>
+        <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="ps-btn ps-btn-secondary">Open App</a>
+      </div>
+    </div>
+    <div class="ps-visual"><div class="screen">{% include product-screen.html name="bqqk" %}</div></div>
+  </div>
+
+  <div class="ps-row reverse">
     <div class="ps-content">
       <span class="ps-badge">Enterprise ERP</span>
       <h2 class="ps-title">Texa</h2>
@@ -67,24 +85,6 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
       </div>
     </div>
     <div class="ps-visual"><div class="screen">{% include product-screen.html name="texa" %}</div></div>
-  </div>
-
-  <div class="ps-row reverse">
-    <div class="ps-content">
-      <span class="ps-badge">Data Modelling</span>
-      <h2 class="ps-title">SoulModel</h2>
-      <p class="ps-desc">AI-powered data modelling platform that merges multiple source systems into unified Data Vault or Dimensional models. Enterprise-grade, lightning-fast, intelligent.</p>
-      <div class="ps-tags">
-        <span class="ps-tag">AI-Powered</span>
-        <span class="ps-tag">Data Vault</span>
-        <span class="ps-tag">Multi-Source</span>
-      </div>
-      <div class="ps-actions">
-        <a href="/soulmodel/" class="ps-btn ps-btn-primary">Learn More</a>
-        <a href="/request-demo/" class="ps-btn ps-btn-secondary">Request a demo</a>
-      </div>
-    </div>
-    <div class="ps-visual"><div class="screen">{% include product-screen.html name="soulmodel" %}</div></div>
   </div>
 
   <div class="ps-row">
@@ -122,6 +122,25 @@ description: "DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS: softwar
     </div>
     <div class="ps-visual"><div class="screen">{% include product-screen.html name="soulshs" %}</div></div>
   </div>
+
+  <div class="ps-row">
+    <div class="ps-content">
+      <span class="ps-badge">Data Modelling</span>
+      <h2 class="ps-title">SoulModel</h2>
+      <p class="ps-desc">AI-powered data modelling platform that merges multiple source systems into unified Data Vault or Dimensional models. Enterprise-grade, lightning-fast, intelligent.</p>
+      <div class="ps-tags">
+        <span class="ps-tag">AI-Powered</span>
+        <span class="ps-tag">Data Vault</span>
+        <span class="ps-tag">Multi-Source</span>
+      </div>
+      <div class="ps-actions">
+        <a href="/soulmodel/" class="ps-btn ps-btn-primary">Learn More</a>
+        <a href="/request-demo/" class="ps-btn ps-btn-secondary">Request a demo</a>
+      </div>
+    </div>
+    <div class="ps-visual"><div class="screen">{% include product-screen.html name="soulmodel" %}</div></div>
+  </div>
+
 </div>
 
 <section class="home-section alt">

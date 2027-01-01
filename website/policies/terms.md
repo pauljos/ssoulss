@@ -10,7 +10,7 @@ updated: "26 December 2026"
 
 ## Accepting these terms
 
-These terms apply to this website and to our products: DocAround (formerly Souldoc), Bookly, Texa, SoulModel, SoulVault and SoulsHS. By using them you agree to these terms and to our [privacy policy](/policies/privacy/).
+These terms apply to this website and to our products: DocAround (formerly Souldoc), Civic, BQQK (formerly Bookly), Texa, SoulModel, SoulVault and SoulsHS. By using them you agree to these terms and to our [privacy policy](/policies/privacy/).
 
 If you have a signed agreement with us, or a product shows its own terms, those come first wherever they differ from this page.
 

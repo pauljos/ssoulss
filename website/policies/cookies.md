@@ -20,12 +20,12 @@ If you leave it on "My country", nothing is stored. If you preview a festival or
 
 ## Services from other companies
 
-- **Booking calendar.** It loads only when you choose "Show available times". It comes from our Bookly service, which may store what it needs to make the booking work.
+- **Booking calendar.** It loads only when you choose "Show available times". It comes from our BQQK service, which may store what it needs to make the booking work.
 - **Forms.** When you submit a form, it is sent to Formspree, which may use cookies to prevent spam.
 
 ## Our products
 
-Products you sign in to, such as DocAround, Bookly, Texa, SoulModel, SoulVault and SoulsHS, run on their own addresses. They use the storage they need to keep you signed in and secure.
+Products you sign in to, such as DocAround, Civic, BQQK, Texa, SoulModel, SoulVault and SoulsHS, run on their own addresses. They use the storage they need to keep you signed in and secure.
 
 ## Changes and questions
 

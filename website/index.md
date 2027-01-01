@@ -2,7 +2,7 @@
 layout: home-modern
 title: "Enterprise software and AI consulting"
 permalink: /
-description: "SSoulSS builds AI-powered products for healthcare, apparel, safety, scheduling and data, with engineering and consulting teams in Kochi and London."
+description: "SSoulSS builds AI-powered products for healthcare, local government, apparel, safety, scheduling and data, with engineering and consulting teams in Kochi and London."
 ---
 
 

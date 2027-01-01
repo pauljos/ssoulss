@@ -34,11 +34,12 @@ description: "Ask SSoulSS to delete, correct, show or export the personal data w
       <div class="form-group"><label for="req-product">Which product?</label>
         <select id="req-product" name="product" required>
           <option value="docaround">DocAround (formerly Souldoc)</option>
-          <option value="bookly">Bookly</option>
+          <option value="civic">Civic</option>
+          <option value="bqqk">BQQK (formerly Bookly)</option>
           <option value="texa">Texa</option>
-          <option value="soulmodel">SoulModel</option>
           <option value="soulvault">SoulVault</option>
           <option value="soulshs">SoulsHS</option>
+          <option value="soulmodel">SoulModel</option>
           <option value="website">This website</option>
           <option value="all">All of them, or not sure</option>
         </select>

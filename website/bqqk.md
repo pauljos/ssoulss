@@ -1,8 +1,9 @@
 ---
 layout: product-page
-title: Bookly
-permalink: /bookly/
-description: "Bookly is a scheduling and booking platform for clinics, salons, gyms, studios and consultants, with reminders and online payments."
+title: BQQK
+permalink: /bqqk/
+redirect_from: /bookly/
+description: "BQQK, formerly Bookly, is online booking for salons, clinics, fitness, classes and more, with a live queue and events."
 ---
 
 <!-- Hero Section -->
@@ -10,16 +11,16 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
   <div class="rosette" data-rosette></div>
   <div class="hero-container">
     <div class="hero-content">
-      <p class="product-name">Bookly</p>
-      <h1>Bookings made simple — for any business, any industry</h1>
-      <p>A universal scheduling and booking platform built for clinics, salons, gyms, studios, consultants, and more. Automate appointments, reduce no-shows, and delight your customers.</p>
+      <p class="product-name">BQQK</p>
+      <h1>Take bookings while you work</h1>
+      <p>Customers choose a free time on your page, without an account. You see it on your phone or computer, and nobody has to pick up the phone.</p>
       <div class="hero-buttons">
         <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open App Now</a>
         <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
       </div>
     </div>
     <div class="hero-image">
-      {% include product-screen.html name="bookly" alt="Bookly home page: search and book appointments instantly" %}
+      {% include product-screen.html name="bqqk" alt="BQQK home page: search for a shop, service or town and choose a free time" %}
     </div>
   </div>
 </section>
@@ -28,7 +29,7 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
 <section class="features-section">
   <div class="section-container">
     <h2 class="section-title">Everything you need to manage bookings</h2>
-    <p class="section-subtitle">From solo practitioners to multi-location businesses — Bookly scales with your team and your customers.</p>
+    <p class="section-subtitle">From solo practitioners to multi-location businesses — BQQK scales with your team and your customers.</p>
     <div class="features-grid">
       <div class="feature-box">
         <div class="feature-icon">
@@ -40,8 +41,8 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
             <path d="M8 14h.01M12 14h.01M16 14h.01" stroke="#059669" stroke-linecap="round"/>
           </svg>
         </div>
-        <h3>Smart Scheduling</h3>
-        <p>Online booking with real-time availability, buffer times, and multi-staff calendar management — no back-and-forth required.</p>
+        <h3>Online Booking</h3>
+        <p>Customers book themselves and see only the times you really have free. Set prices, length and staff for each service.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon">
@@ -50,8 +51,8 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
             <path d="M13.73 21a2 2 0 0 1-3.46 0" stroke="#059669"/>
           </svg>
         </div>
-        <h3>Automated Reminders</h3>
-        <p>Reduce no-shows with automated SMS and email reminders. Customise timing and message content for every service type.</p>
+        <h3>Customers Kept Informed</h3>
+        <p>Confirm, move or cancel a booking, and the customer is told. Their booking code lets them change it themselves.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon">
@@ -62,8 +63,8 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
             <path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="#059669"/>
           </svg>
         </div>
-        <h3>Multi-Staff Management</h3>
-        <p>Assign bookings to individual team members, manage their working hours, and view staff performance from one dashboard.</p>
+        <h3>Live Queue</h3>
+        <p>Call the next customer, add walk-ins between bookings, run several counters and show the queue on a TV.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon">
@@ -72,20 +73,18 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
             <line x1="2" y1="10" x2="22" y2="10" stroke="#059669"/>
           </svg>
         </div>
-        <h3>Online Payments</h3>
-        <p>Accept upfront payments, deposits, or pay-later options. Integrated with popular payment gateways with automatic receipts.</p>
+        <h3>Events</h3>
+        <p>Open places for a class, a health camp or a special offer. Share a link or QR code and scan tickets at the door.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="2">
-            <rect x="2" y="2" width="20" height="20" rx="2" fill="#D1FAE5" stroke="#059669"/>
-            <line x1="18" y1="18" x2="18" y2="10" stroke="#059669"/>
-            <line x1="12" y1="18" x2="12" y2="6" stroke="#059669"/>
-            <line x1="6" y1="18" x2="6" y2="14" stroke="#059669"/>
+            <circle cx="12" cy="12" r="10" fill="#D1FAE5" stroke="#059669"/>
+            <path d="M12 6v6l4 2" stroke="#059669" stroke-linecap="round"/>
           </svg>
         </div>
-        <h3>Analytics & Reports</h3>
-        <p>Track booking trends, revenue, cancellation rates, and customer retention. Make data-driven decisions to grow your business.</p>
+        <h3>Your Hours</h3>
+        <p>Set different hours for every day and each person. Block some hours, a day or a holiday, and customers see it straight away.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon">
@@ -95,8 +94,8 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="#059669"/>
           </svg>
         </div>
-        <h3>Custom Booking Page</h3>
-        <p>A branded, embeddable booking page your customers can access 24/7. Customise colours, services, and availability in minutes.</p>
+        <h3>Your Own Booking Page</h3>
+        <p>Send the link, print the QR code, or add a booking box to your own website.</p>
       </div>
     </div>
   </div>
@@ -106,7 +105,7 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
 <section class="home-section">
   <div class="section-container">
     <h2 class="section-title">Built for every industry</h2>
-    <p class="section-subtitle">Whether you run a clinic, a gym, or a consulting practice — Bookly adapts to your workflow.</p>
+    <p class="section-subtitle">Whether you run a clinic, a gym, or a consulting practice — BQQK adapts to your workflow.</p>
     <div class="tiles">
       <div class="tile">
         <h3>Healthcare</h3>
@@ -144,23 +143,18 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
     <div class="tiles">
       <div class="tile">
         <div class="step-no">1</div>
-        <h3>Create Your Workspace</h3>
-        <p>Sign up and configure your business profile, services, and working hours in minutes.</p>
+        <h3>Register</h3>
+        <p>Your name, address and what you do. We check new shops before they appear.</p>
       </div>
       <div class="tile">
         <div class="step-no">2</div>
-        <h3>Add Your Team</h3>
-        <p>Invite staff members, set their schedules, and assign them to specific services.</p>
+        <h3>Add Services or an Event</h3>
+        <p>Set prices, how long each takes and when you are open. Or add an event with a number of places.</p>
       </div>
       <div class="tile">
         <div class="step-no">3</div>
-        <h3>Share Your Link</h3>
-        <p>Share your booking page link or embed it on your website — customers book instantly.</p>
-      </div>
-      <div class="tile">
-        <div class="step-no">4</div>
-        <h3>Grow Your Business</h3>
-        <p>Use analytics and automated follow-ups to retain customers and grow revenue.</p>
+        <h3>Share Your Page</h3>
+        <p>Send the link, print the QR code or add the box to your website.</p>
       </div>
     </div>
   </div>
@@ -169,7 +163,7 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
 <!-- Key Highlights -->
 <section class="home-section">
   <div class="section-container">
-    <h2 class="section-title">Why teams choose Bookly</h2>
+    <h2 class="section-title">Why teams choose BQQK</h2>
     <p class="section-subtitle">Designed to be powerful yet simple — so you focus on your customers, not the software.</p>
     <div class="tiles">
       <div class="tile">
@@ -181,8 +175,8 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
         <p>Your customer data is encrypted, isolated per workspace, and never shared with third parties.</p>
       </div>
       <div class="tile">
-        <h3>Lightning Fast</h3>
-        <p>Built on modern cloud infrastructure with 99.9% uptime and near-instant page loads globally.</p>
+        <h3>Search Across Countries</h3>
+        <p>Customers see shops in their own country first, and can list providers from all countries in one search.</p>
       </div>
       <div class="tile">
         <h3>Multi-Tenant</h3>
@@ -197,9 +191,9 @@ description: "Bookly is a scheduling and booking platform for clinics, salons, g
   <div class="rosette" data-rosette></div>
   <div class="cta-container">
     <h2>Start accepting bookings today</h2>
-    <p>Join businesses of all sizes using Bookly to manage appointments and grow their customer base.</p>
+    <p>Join businesses of all sizes using BQQK to manage appointments and grow their customer base.</p>
     <div class="hero-buttons">
-      <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open Bookly</a>
+      <a href="https://bookly-landing.onrender.com" target="_blank" rel="noopener" class="btn-hero btn-hero-white">Open BQQK</a>
       <a href="/contact/" class="btn-hero btn-hero-outline">Contact Sales</a>
     </div>
   </div>
